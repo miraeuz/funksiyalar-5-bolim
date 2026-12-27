@@ -56,7 +56,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef salomlash():\n    print(\"Salom\")\n    print(\"Dunyo\")\n\nsalomlash()\nsalomlash()\n```",
    "code": "def salomlash():\n    print(\"Salom\")\n    print(\"Dunyo\")\n\nsalomlash()\nsalomlash()",
    "correct_answer": "Salom\nDunyo\nSalom\nDunyo",
-   "explanation": "`def` faqat funksiyani yaratadi; kod esa har bir **chaqiruv**da ishlaydi. Ikki chaqiruv — matn ikki marta chiqadi."
+   "explanation": "`def` faqat funksiyani yaratadi; kod esa har bir **chaqiruv**da ishlaydi. Ikki chaqiruv — matn ikki marta chiqadi.",
+   "family": 1,
+   "variant": 0
   },
   {
    "id": 2,
@@ -78,7 +80,9 @@
     "D) Boshlandi"
    ],
    "correct_answer": "D",
-   "explanation": "Funksiya chaqirilmagani uchun uning ichidagi `print` hech qachon ishlamaydi. Faqat oxirgi `print` bajariladi."
+   "explanation": "Funksiya chaqirilmagani uchun uning ichidagi `print` hech qachon ishlamaydi. Faqat oxirgi `print` bajariladi.",
+   "family": 2,
+   "variant": 0
   },
   {
    "id": 3,
@@ -95,7 +99,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef salom(ism):\n    print(f\"Salom, {ism}!\")\n\nsalom(\"Ali\")\nsalom(\"Madina\")\n```",
    "code": "def salom(ism):\n    print(f\"Salom, {ism}!\")\n\nsalom(\"Ali\")\nsalom(\"Madina\")",
    "correct_answer": "Salom, Ali!\nSalom, Madina!",
-   "explanation": "Parametr `ism` har chaqiruvda yangi qiymat oladi: avval `Ali`, keyin `Madina`."
+   "explanation": "Parametr `ism` har chaqiruvda yangi qiymat oladi: avval `Ali`, keyin `Madina`.",
+   "family": 3,
+   "variant": 0
   },
   {
    "id": 4,
@@ -111,7 +117,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef f(x):\n    return x * 2\n    print(\"Tugadi\")\n\nprint(f(5))\n```",
    "code": "def f(x):\n    return x * 2\n    print(\"Tugadi\")\n\nprint(f(5))",
    "correct_answer": "10",
-   "explanation": "`return` funksiyani tugatadi, undan keyingi `print` hech qachon bajarilmaydi. Faqat `f(5)` natijasi chop etiladi."
+   "explanation": "`return` funksiyani tugatadi, undan keyingi `print` hech qachon bajarilmaydi. Faqat `f(5)` natijasi chop etiladi.",
+   "family": 4,
+   "variant": 0
   },
   {
    "id": 5,
@@ -128,7 +136,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef a(x):\n    print(x + 1)\n\nnatija = a(4)\nprint(natija)\n```",
    "code": "def a(x):\n    print(x + 1)\n\nnatija = a(4)\nprint(natija)",
    "correct_answer": "5\nNone",
-   "explanation": "`a` natijani faqat **chop etadi** (5), hech narsa qaytarmaydi — shuning uchun `natija` ning qiymati `None`."
+   "explanation": "`a` natijani faqat **chop etadi** (5), hech narsa qaytarmaydi — shuning uchun `natija` ning qiymati `None`.",
+   "family": 5,
+   "variant": 0
   },
   {
    "id": 6,
@@ -150,7 +160,9 @@
     "D) 11"
    ],
    "correct_answer": "D",
-   "explanation": "`return` qiymatni qaytaradi: `natija` = 10, keyin 10 + 1 = 11."
+   "explanation": "`return` qiymatni qaytaradi: `natija` = 10, keyin 10 + 1 = 11.",
+   "family": 6,
+   "variant": 0
   },
   {
    "id": 7,
@@ -166,7 +178,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef kvadrat(x):\n    return x * x\n\nprint(kvadrat(3) + kvadrat(4))\n```",
    "code": "def kvadrat(x):\n    return x * x\n\nprint(kvadrat(3) + kvadrat(4))",
    "correct_answer": "25",
-   "explanation": "Ikkala chaqiruv ham qiymat qaytaradi va ular hisobda ishlatiladi: 9 + 16 = 25."
+   "explanation": "Ikkala chaqiruv ham qiymat qaytaradi va ular hisobda ishlatiladi: 9 + 16 = 25.",
+   "family": 7,
+   "variant": 0
   },
   {
    "id": 8,
@@ -183,7 +197,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef tekshir(n):\n    if n < 0:\n        return \"manfiy\"\n    return \"musbat yoki nol\"\n\nprint(tekshir(-5), tekshir(0))\n```",
    "code": "def tekshir(n):\n    if n < 0:\n        return \"manfiy\"\n    return \"musbat yoki nol\"\n\nprint(tekshir(-5), tekshir(0))",
    "correct_answer": "manfiy musbat yoki nol",
-   "explanation": "`-5` uchun birinchi `return` ishlaydi va funksiya tugaydi; `0` uchun shart yolgʻon, ikkinchi `return` ishlaydi."
+   "explanation": "`-5` uchun birinchi `return` ishlaydi va funksiya tugaydi; `0` uchun shart yolgʻon, ikkinchi `return` ishlaydi.",
+   "family": 8,
+   "variant": 0
   },
   {
    "id": 9,
@@ -199,7 +215,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef yuza(a, b):\n    \"\"\"Toʻrtburchak yuzini qaytaradi.\"\"\"\n    return a * b\n\nprint(yuza(3, 4))\n```",
    "code": "def yuza(a, b):\n    \"\"\"Toʻrtburchak yuzini qaytaradi.\"\"\"\n    return a * b\n\nprint(yuza(3, 4))",
    "correct_answer": "12",
-   "explanation": "Docstring faqat izoh vazifasini bajaradi; funksiya baribir `a * b` = 12 ni qaytaradi."
+   "explanation": "Docstring faqat izoh vazifasini bajaradi; funksiya baribir `a * b` = 12 ni qaytaradi.",
+   "family": 9,
+   "variant": 0
   },
   {
    "id": 10,
@@ -221,7 +239,9 @@
     "D) Xato chiqadi"
    ],
    "correct_answer": "A",
-   "explanation": "Python `return` boʻlmagan funksiyadan `None` qaytaradi."
+   "explanation": "Python `return` boʻlmagan funksiyadan `None` qaytaradi.",
+   "family": 10,
+   "variant": 0
   },
   {
    "id": 11,
@@ -236,7 +256,9 @@
    ],
    "question": "Funksiya `def` bilan yaratilishi bilan darrov ishlay boshlaydi.",
    "correct_answer": "False",
-   "explanation": "Funksiya faqat **chaqirilganda** ishlaydi. `def` uni yaratib qoʻyadi, xolos."
+   "explanation": "Funksiya faqat **chaqirilganda** ishlaydi. `def` uni yaratib qoʻyadi, xolos.",
+   "family": 11,
+   "variant": 0
   },
   {
    "id": 12,
@@ -251,7 +273,9 @@
    ],
    "question": "`return` dan keyin yozilgan qatorlar bajariladi.",
    "correct_answer": "False",
-   "explanation": "`return` funksiyani shu zahoti tugatadi — undan keyingi qatorlar hech qachon ishlamaydi."
+   "explanation": "`return` funksiyani shu zahoti tugatadi — undan keyingi qatorlar hech qachon ishlamaydi.",
+   "family": 12,
+   "variant": 0
   },
   {
    "id": 13,
@@ -268,7 +292,9 @@
    "question": "Boʻsh joyga qaysi soʻz yoziladi (funksiya yigʻindini qaytarishi uchun)?\n\n```python\ndef qosh(a, b):\n    ____ a + b\n\nprint(qosh(2, 3))\n```",
    "code": "def qosh(a, b):\n    ____ a + b\n\nprint(qosh(2, 3))",
    "correct_answer": "return",
-   "explanation": "Natijani qaytarish uchun `return` kerak. `print` boʻlsa `print(qosh(2, 3))` ichida `None` chiqardi."
+   "explanation": "Natijani qaytarish uchun `return` kerak. `print` boʻlsa `print(qosh(2, 3))` ichida `None` chiqardi.",
+   "family": 13,
+   "variant": 0
   },
   {
    "id": 14,
@@ -284,7 +310,9 @@
    "question": "Boʻsh joyga nima yoziladi (funksiyani yaratish uchun)?\n\n```python\n____ salom():\n    print(\"Salom\")\n\nsalom()\n```",
    "code": "____ salom():\n    print(\"Salom\")\n\nsalom()",
    "correct_answer": "def",
-   "explanation": "Funksiya `def` kalit soʻzi bilan yaratiladi."
+   "explanation": "Funksiya `def` kalit soʻzi bilan yaratiladi.",
+   "family": 14,
+   "variant": 0
   },
   {
    "id": 15,
@@ -306,7 +334,9 @@
     "D) SyntaxError"
    ],
    "correct_answer": "C",
-   "explanation": "Funksiyani chaqirishdan **oldin** yaratish kerak: `kvadrat` nomi hali mavjud emas."
+   "explanation": "Funksiyani chaqirishdan **oldin** yaratish kerak: `kvadrat` nomi hali mavjud emas.",
+   "family": 15,
+   "variant": 0
   },
   {
    "id": 16,
@@ -327,7 +357,9 @@
     "D) Ikkalasi ham bir xil"
    ],
    "correct_answer": "C",
-   "explanation": "Faqat `return` natijani qaytaradi; `print` esa faqat ekranga chiqaradi va `None` qoldiradi."
+   "explanation": "Faqat `return` natijani qaytaradi; `print` esa faqat ekranga chiqaradi va `None` qoldiradi.",
+   "family": 16,
+   "variant": 0
   },
   {
    "id": 17,
@@ -351,7 +383,9 @@
     "C",
     "D"
    ],
-   "explanation": "`5 * 5 = 25` va `9 + 16 = 25`. Qolganlari: 30 va 13."
+   "explanation": "`5 * 5 = 25` va `9 + 16 = 25`. Qolganlari: 30 va 13.",
+   "family": 17,
+   "variant": 0
   },
   {
    "id": 18,
@@ -368,7 +402,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef toliq_ism(ism, familiya):\n    return ism + \" \" + familiya\n\nprint(toliq_ism(\"Aziz\", \"Karimov\"))\n```",
    "code": "def toliq_ism(ism, familiya):\n    return ism + \" \" + familiya\n\nprint(toliq_ism(\"Aziz\", \"Karimov\"))",
    "correct_answer": "Aziz Karimov",
-   "explanation": "Argumentlar tartib bilan parametrlarga beriladi: `ism` = `Aziz`, `familiya` = `Karimov`."
+   "explanation": "Argumentlar tartib bilan parametrlarga beriladi: `ism` = `Aziz`, `familiya` = `Karimov`.",
+   "family": 18,
+   "variant": 0
   },
   {
    "id": 19,
@@ -384,7 +420,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef bolish(a, b):\n    return a / b\n\nprint(bolish(10, 2))\nprint(bolish(2, 10))\n```",
    "code": "def bolish(a, b):\n    return a / b\n\nprint(bolish(10, 2))\nprint(bolish(2, 10))",
    "correct_answer": "5.0\n0.2",
-   "explanation": "Pozitsion argumentlarda tartib muhim: `10 / 2 = 5.0`, `2 / 10 = 0.2`."
+   "explanation": "Pozitsion argumentlarda tartib muhim: `10 / 2 = 5.0`, `2 / 10 = 0.2`.",
+   "family": 19,
+   "variant": 0
   },
   {
    "id": 20,
@@ -406,7 +444,9 @@
     "D) NameError"
    ],
    "correct_answer": "A",
-   "explanation": "Funksiya 2 ta argument kutadi, 1 ta berildi — `TypeError`."
+   "explanation": "Funksiya 2 ta argument kutadi, 1 ta berildi — `TypeError`.",
+   "family": 20,
+   "variant": 0
   },
   {
    "id": 21,
@@ -428,7 +468,9 @@
     "D) IndexError"
    ],
    "correct_answer": "A",
-   "explanation": "Argumentlar soni parametrlar soniga mos kelmasa `TypeError` chiqadi (ortiqcha ham xato)."
+   "explanation": "Argumentlar soni parametrlar soniga mos kelmasa `TypeError` chiqadi (ortiqcha ham xato).",
+   "family": 21,
+   "variant": 0
   },
   {
    "id": 22,
@@ -444,7 +486,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef statistika(sonlar):\n    return min(sonlar), max(sonlar), sum(sonlar) / len(sonlar)\n\nkichik, katta, ortacha = statistika([4, 9, 2, 7])\nprint(kichik, katta, ortacha)\n```",
    "code": "def statistika(sonlar):\n    return min(sonlar), max(sonlar), sum(sonlar) / len(sonlar)\n\nkichik, katta, ortacha = statistika([4, 9, 2, 7])\nprint(kichik, katta, ortacha)",
    "correct_answer": "2 9 5.5",
-   "explanation": "Funksiya kortej qaytaradi va u uchta oʻzgaruvchiga ochiladi: eng kichigi 2, eng kattasi 9, oʻrtachasi 22 / 4 = 5.5."
+   "explanation": "Funksiya kortej qaytaradi va u uchta oʻzgaruvchiga ochiladi: eng kichigi 2, eng kattasi 9, oʻrtachasi 22 / 4 = 5.5.",
+   "family": 22,
+   "variant": 0
   },
   {
    "id": 23,
@@ -460,7 +504,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef f(a, b):\n    return a + b, a * b\n\nnatija = f(3, 4)\nprint(natija)\nprint(type(natija))\n```",
    "code": "def f(a, b):\n    return a + b, a * b\n\nnatija = f(3, 4)\nprint(natija)\nprint(type(natija))",
    "correct_answer": "(7, 12)\n<class 'tuple'>",
-   "explanation": "Bir nechta qiymat qaytarilsa, Python ularni **kortej** qilib qaytaradi: `(7, 12)`."
+   "explanation": "Bir nechta qiymat qaytarilsa, Python ularni **kortej** qilib qaytaradi: `(7, 12)`.",
+   "family": 23,
+   "variant": 0
   },
   {
    "id": 24,
@@ -481,7 +527,9 @@
     "D) Argument"
    ],
    "correct_answer": "C",
-   "explanation": "Parametr — taʼrifdagi nom, argument — chaqirishda beriladigan qiymat."
+   "explanation": "Parametr — taʼrifdagi nom, argument — chaqirishda beriladigan qiymat.",
+   "family": 24,
+   "variant": 0
   },
   {
    "id": 25,
@@ -502,7 +550,9 @@
     "D) Parametr"
    ],
    "correct_answer": "B",
-   "explanation": "Chaqirishda beriladigan qiymat — argument."
+   "explanation": "Chaqirishda beriladigan qiymat — argument.",
+   "family": 25,
+   "variant": 0
   },
   {
    "id": 26,
@@ -517,7 +567,9 @@
    ],
    "question": "`print`, `len`, `max` va `sorted` — oʻrnatilgan (built-in) funksiyalar.",
    "correct_answer": "True",
-   "explanation": "Ular Pythonning oʻzida tayyor; foydalanuvchi funksiyalari esa `def` bilan yoziladi."
+   "explanation": "Ular Pythonning oʻzida tayyor; foydalanuvchi funksiyalari esa `def` bilan yoziladi.",
+   "family": 26,
+   "variant": 0
   },
   {
    "id": 27,
@@ -538,7 +590,9 @@
     "D) Ekranga matn chiqaradi"
    ],
    "correct_answer": "C",
-   "explanation": "Sof funksiya natijasi faqat argumentlarga bogʻliq; ekranga chiqarish, global holatni oʻzgartirish yon taʼsir hisoblanadi."
+   "explanation": "Sof funksiya natijasi faqat argumentlarga bogʻliq; ekranga chiqarish, global holatni oʻzgartirish yon taʼsir hisoblanadi.",
+   "family": 27,
+   "variant": 0
   },
   {
    "id": 28,
@@ -554,7 +608,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef kvadrat(x):\n    return x * x\n\ndef masofa(x1, y1, x2, y2):\n    return (kvadrat(x2 - x1) + kvadrat(y2 - y1)) ** 0.5\n\nprint(masofa(0, 0, 3, 4))\n```",
    "code": "def kvadrat(x):\n    return x * x\n\ndef masofa(x1, y1, x2, y2):\n    return (kvadrat(x2 - x1) + kvadrat(y2 - y1)) ** 0.5\n\nprint(masofa(0, 0, 3, 4))",
    "correct_answer": "5.0",
-   "explanation": "`masofa` ichida `kvadrat` chaqiriladi: 3² + 4² = 25, ildizi 5.0."
+   "explanation": "`masofa` ichida `kvadrat` chaqiriladi: 3² + 4² = 25, ildizi 5.0.",
+   "family": 28,
+   "variant": 0
   },
   {
    "id": 29,
@@ -570,7 +626,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef qosh(royxat):\n    royxat.append(99)\n\na = [1, 2]\nqosh(a)\nprint(a)\n```",
    "code": "def qosh(royxat):\n    royxat.append(99)\n\na = [1, 2]\nqosh(a)\nprint(a)",
    "correct_answer": "[1, 2, 99]",
-   "explanation": "Roʻyxat funksiyaga **oʻzi** uzatiladi (nusxasi emas), shuning uchun `append` tashqaridagi `a` ni ham oʻzgartiradi."
+   "explanation": "Roʻyxat funksiyaga **oʻzi** uzatiladi (nusxasi emas), shuning uchun `append` tashqaridagi `a` ni ham oʻzgartiradi.",
+   "family": 29,
+   "variant": 0
   },
   {
    "id": 30,
@@ -592,7 +650,9 @@
     "D) 1"
    ],
    "correct_answer": "A",
-   "explanation": "`royxat + [5]` **yangi** roʻyxat yaratadi va lokal nomga biriktiradi; tashqaridagi `a` oʻzgarmaydi — uzunligi 2."
+   "explanation": "`royxat + [5]` **yangi** roʻyxat yaratadi va lokal nomga biriktiradi; tashqaridagi `a` oʻzgarmaydi — uzunligi 2.",
+   "family": 30,
+   "variant": 0
   },
   {
    "id": 31,
@@ -608,7 +668,9 @@
    "question": "Boʻsh joyga nima yoziladi (funksiya ikkita qiymatni qaytarishi uchun)?\n\n```python\ndef f(a, b):\n    return a + b, ____\n\nx, y = f(5, 3)\nprint(x, y)\n```",
    "code": "def f(a, b):\n    return a + b, ____\n\nx, y = f(5, 3)\nprint(x, y)",
    "correct_answer": "a - b",
-   "explanation": "`a + b` = 8 va `a - b` = 2 kortejda qaytadi hamda `x`, `y` ga ochiladi."
+   "explanation": "`a + b` = 8 va `a - b` = 2 kortejda qaytadi hamda `x`, `y` ga ochiladi.",
+   "family": 31,
+   "variant": 0
   },
   {
    "id": 32,
@@ -633,7 +695,9 @@
     "A",
     "D"
    ],
-   "explanation": "`10 - 3 = 7` va `8 - 1 = 7`. `f(3, 10)` = -7, `f(7)` esa xato (argument yetishmaydi)."
+   "explanation": "`10 - 3 = 7` va `8 - 1 = 7`. `f(3, 10)` = -7, `f(7)` esa xato (argument yetishmaydi).",
+   "family": 32,
+   "variant": 0
   },
   {
    "id": 33,
@@ -648,7 +712,9 @@
    ],
    "question": "Funksiya boshqa funksiyani chaqirishi mumkin.",
    "correct_answer": "True",
-   "explanation": "Katta masalani kichik funksiyalarga boʻlish — yaxshi dasturlashning asosi."
+   "explanation": "Katta masalani kichik funksiyalarga boʻlish — yaxshi dasturlashning asosi.",
+   "family": 33,
+   "variant": 0
   },
   {
    "id": 34,
@@ -664,7 +730,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef kredit(summa, oylar, foiz):\n    jami = summa + summa * foiz / 100\n    return round(jami / oylar)\n\nprint(kredit(12000, 12, 20))\nprint(kredit(foiz=20, summa=12000, oylar=12))\n```",
    "code": "def kredit(summa, oylar, foiz):\n    jami = summa + summa * foiz / 100\n    return round(jami / oylar)\n\nprint(kredit(12000, 12, 20))\nprint(kredit(foiz=20, summa=12000, oylar=12))",
    "correct_answer": "1200\n1200",
-   "explanation": "Kalitli argumentlarda tartib muhim emas: ikkala chaqiruv ham bir xil qiymatlarni beradi — (12000 + 2400) / 12 = 1200."
+   "explanation": "Kalitli argumentlarda tartib muhim emas: ikkala chaqiruv ham bir xil qiymatlarni beradi — (12000 + 2400) / 12 = 1200.",
+   "family": 34,
+   "variant": 0
   },
   {
    "id": 35,
@@ -680,7 +748,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef tanishtir(ism, yosh, shahar):\n    return f\"{ism}, {yosh} yosh, {shahar}\"\n\nprint(tanishtir(\"Laylo\", shahar=\"Fargʻona\", yosh=16))\n```",
    "code": "def tanishtir(ism, yosh, shahar):\n    return f\"{ism}, {yosh} yosh, {shahar}\"\n\nprint(tanishtir(\"Laylo\", shahar=\"Fargʻona\", yosh=16))",
    "correct_answer": "Laylo, 16 yosh, Fargʻona",
-   "explanation": "Avval pozitsion argument (`Laylo` → `ism`), keyin kalitlilar nomi boʻyicha joylashadi."
+   "explanation": "Avval pozitsion argument (`Laylo` → `ism`), keyin kalitlilar nomi boʻyicha joylashadi.",
+   "family": 35,
+   "variant": 0
   },
   {
    "id": 36,
@@ -702,7 +772,9 @@
     "D) TypeError"
    ],
    "correct_answer": "C",
-   "explanation": "Kalitli argumentdan keyin pozitsion argument yozib boʻlmaydi — bu sintaksis xatosi."
+   "explanation": "Kalitli argumentdan keyin pozitsion argument yozib boʻlmaydi — bu sintaksis xatosi.",
+   "family": 36,
+   "variant": 0
   },
   {
    "id": 37,
@@ -718,7 +790,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(\"a\", \"b\", sep=\"-\", end=\"!\\n\")\nprint(\"x\")\n```",
    "code": "print(\"a\", \"b\", sep=\"-\", end=\"!\\n\")\nprint(\"x\")",
    "correct_answer": "a-b!\nx",
-   "explanation": "`sep` argumentlar orasiga `-` qoʻyadi, `end` esa oxirgi `\\n` ni `!` + yangi qator bilan almashtiradi."
+   "explanation": "`sep` argumentlar orasiga `-` qoʻyadi, `end` esa oxirgi `\\n` ni `!` + yangi qator bilan almashtiradi.",
+   "family": 37,
+   "variant": 0
   },
   {
    "id": 38,
@@ -740,7 +814,9 @@
     "D) [3, 1, 2]"
    ],
    "correct_answer": "B",
-   "explanation": "`reverse=True` kalitli argumenti kamayish tartibida saralaydi."
+   "explanation": "`reverse=True` kalitli argumenti kamayish tartibida saralaydi.",
+   "family": 38,
+   "variant": 0
   },
   {
    "id": 39,
@@ -762,7 +838,9 @@
     "D) 3.142"
    ],
    "correct_answer": "C",
-   "explanation": "`ndigits=2` — verguldan keyin 2 xona qoldirib yaxlitlaydi."
+   "explanation": "`ndigits=2` — verguldan keyin 2 xona qoldirib yaxlitlaydi.",
+   "family": 39,
+   "variant": 0
   },
   {
    "id": 40,
@@ -778,7 +856,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef ulanish(server, *, port, xavfsiz):\n    return f\"{server}:{port} (xavfsiz={xavfsiz})\"\n\nprint(ulanish(\"mirae.uz\", port=443, xavfsiz=True))\n```",
    "code": "def ulanish(server, *, port, xavfsiz):\n    return f\"{server}:{port} (xavfsiz={xavfsiz})\"\n\nprint(ulanish(\"mirae.uz\", port=443, xavfsiz=True))",
    "correct_answer": "mirae.uz:443 (xavfsiz=True)",
-   "explanation": "`*` dan keyingi `port` va `xavfsiz` faqat nomi bilan beriladi — shunday berilgan."
+   "explanation": "`*` dan keyingi `port` va `xavfsiz` faqat nomi bilan beriladi — shunday berilgan.",
+   "family": 40,
+   "variant": 0
   },
   {
    "id": 41,
@@ -800,7 +880,9 @@
     "D) mirae.uz:443 chiqadi"
    ],
    "correct_answer": "A",
-   "explanation": "`*` dan keyingi parametrlarni pozitsion berib boʻlmaydi — faqat `port=443, xavfsiz=True` koʻrinishida."
+   "explanation": "`*` dan keyingi parametrlarni pozitsion berib boʻlmaydi — faqat `port=443, xavfsiz=True` koʻrinishida.",
+   "family": 41,
+   "variant": 0
   },
   {
    "id": 42,
@@ -822,7 +904,9 @@
     "D) NameError"
    ],
    "correct_answer": "A",
-   "explanation": "`1` pozitsion tarzda allaqachon `a` ga ketdi; `a=2` yana `a` ga qiymat bermoqchi — `TypeError`."
+   "explanation": "`1` pozitsion tarzda allaqachon `a` ga ketdi; `a=2` yana `a` ga qiymat bermoqchi — `TypeError`.",
+   "family": 42,
+   "variant": 0
   },
   {
    "id": 43,
@@ -844,7 +928,9 @@
     "D) SyntaxError"
    ],
    "correct_answer": "C",
-   "explanation": "Kalit-faqat parametr `xavfsiz` berilmadi (standart qiymati yoʻq) — `TypeError`."
+   "explanation": "Kalit-faqat parametr `xavfsiz` berilmadi (standart qiymati yoʻq) — `TypeError`.",
+   "family": 43,
+   "variant": 0
   },
   {
    "id": 44,
@@ -859,7 +945,9 @@
    ],
    "question": "Kalitli argumentlar berilganda ularning tartibi ahamiyatsiz.",
    "correct_answer": "True",
-   "explanation": "`f(b=1, a=2)` va `f(a=2, b=1)` bir xil ishlaydi — nom boʻyicha moslanadi."
+   "explanation": "`f(b=1, a=2)` va `f(a=2, b=1)` bir xil ishlaydi — nom boʻyicha moslanadi.",
+   "family": 44,
+   "variant": 0
   },
   {
    "id": 45,
@@ -874,7 +962,9 @@
    ],
    "question": "`*` belgisidan keyingi parametrlar faqat nomi bilan berilishi mumkin.",
    "correct_answer": "True",
-   "explanation": "Bu xatolarning oldini oladi: `ulanish(\"mirae.uz\", 443, True)` da `True` nimaligi tushunarsiz."
+   "explanation": "Bu xatolarning oldini oladi: `ulanish(\"mirae.uz\", 443, True)` da `True` nimaligi tushunarsiz.",
+   "family": 45,
+   "variant": 0
   },
   {
    "id": 46,
@@ -899,7 +989,9 @@
     "A",
     "C"
    ],
-   "explanation": "Pozitsion argumentlar avval, kalitlilar keyin keladi va barcha parametrlarga qiymat berilishi kerak."
+   "explanation": "Pozitsion argumentlar avval, kalitlilar keyin keladi va barcha parametrlarga qiymat berilishi kerak.",
+   "family": 46,
+   "variant": 0
   },
   {
    "id": 47,
@@ -915,7 +1007,9 @@
    "question": "Boʻsh joyga nima yoziladi (roʻyxat kamayish tartibida chiqishi uchun)?\n\n```python\nprint(sorted([3, 1, 2], ____=True))\n```",
    "code": "print(sorted([3, 1, 2], ____=True))",
    "correct_answer": "reverse",
-   "explanation": "`sorted` ning `reverse` kalitli argumenti `True` boʻlsa, kamayish tartibida saralanadi."
+   "explanation": "`sorted` ning `reverse` kalitli argumenti `True` boʻlsa, kamayish tartibida saralanadi.",
+   "family": 47,
+   "variant": 0
   },
   {
    "id": 48,
@@ -931,7 +1025,9 @@
    "question": "Boʻsh joyga qaysi kalit nom yoziladi (soʻzlar orasiga chiziqcha qoʻyish uchun)?\n\n```python\nprint(\"a\", \"b\", ____=\"-\")\n```",
    "code": "print(\"a\", \"b\", ____=\"-\")",
    "correct_answer": "sep",
-   "explanation": "`sep` — `print` argumentlari orasidagi ajratuvchi."
+   "explanation": "`sep` — `print` argumentlari orasidagi ajratuvchi.",
+   "family": 48,
+   "variant": 0
   },
   {
    "id": 49,
@@ -952,7 +1048,9 @@
     "D) Qaysi qiymat qaysi parametrga ketayotgani aniq koʻrinadi"
    ],
    "correct_answer": "D",
-   "explanation": "Kalitli argument kodni oʻqishni osonlashtiradi; tezlik yoki xotiraga taʼsir qilmaydi."
+   "explanation": "Kalitli argument kodni oʻqishni osonlashtiradi; tezlik yoki xotiraga taʼsir qilmaydi.",
+   "family": 49,
+   "variant": 0
   },
   {
    "id": 50,
@@ -969,7 +1067,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef bolish(a, b):\n    return a / b\n\nprint(bolish(b=2, a=10))\nprint(bolish(2, 10))\n```",
    "code": "def bolish(a, b):\n    return a / b\n\nprint(bolish(b=2, a=10))\nprint(bolish(2, 10))",
    "correct_answer": "5.0\n0.2",
-   "explanation": "Birinchi chaqiruvda nom boʻyicha: 10 / 2 = 5.0. Ikkinchisida tartib boʻyicha: 2 / 10 = 0.2."
+   "explanation": "Birinchi chaqiruvda nom boʻyicha: 10 / 2 = 5.0. Ikkinchisida tartib boʻyicha: 2 / 10 = 0.2.",
+   "family": 50,
+   "variant": 0
   },
   {
    "id": 51,
@@ -986,7 +1086,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef salom(ism, xabar=\"Xush kelibsiz\"):\n    return f\"{xabar}, {ism}!\"\n\nprint(salom(\"Ali\"))\nprint(salom(\"Ali\", \"Qaytganingizdan xursandmiz\"))\n```",
    "code": "def salom(ism, xabar=\"Xush kelibsiz\"):\n    return f\"{xabar}, {ism}!\"\n\nprint(salom(\"Ali\"))\nprint(salom(\"Ali\", \"Qaytganingizdan xursandmiz\"))",
    "correct_answer": "Xush kelibsiz, Ali!\nQaytganingizdan xursandmiz, Ali!",
-   "explanation": "Birinchi chaqiruvda `xabar` berilmadi — standart qiymat ishlatildi. Ikkinchisida berilgan qiymat standartni bosib oʻtadi."
+   "explanation": "Birinchi chaqiruvda `xabar` berilmadi — standart qiymat ishlatildi. Ikkinchisida berilgan qiymat standartni bosib oʻtadi.",
+   "family": 51,
+   "variant": 0
   },
   {
    "id": 52,
@@ -1003,7 +1105,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef chegirma(narx, foiz=10, minimum=0):\n    yangi = narx - narx * foiz // 100\n    return max(yangi, minimum)\n\nprint(chegirma(50000))\nprint(chegirma(50000, 30))\nprint(chegirma(50000, foiz=90, minimum=20000))\n```",
    "code": "def chegirma(narx, foiz=10, minimum=0):\n    yangi = narx - narx * foiz // 100\n    return max(yangi, minimum)\n\nprint(chegirma(50000))\nprint(chegirma(50000, 30))\nprint(chegirma(50000, foiz=90, minimum=20000))",
    "correct_answer": "45000\n35000\n20000",
-   "explanation": "1) 10% chegirma: 45000. 2) 30%: 35000. 3) 90% chegirmada 5000 chiqadi, lekin `minimum=20000` dan kam boʻlmasligi uchun 20000."
+   "explanation": "1) 10% chegirma: 45000. 2) 30%: 35000. 3) 90% chegirmada 5000 chiqadi, lekin `minimum=20000` dan kam boʻlmasligi uchun 20000.",
+   "family": 52,
+   "variant": 0
   },
   {
    "id": 53,
@@ -1025,7 +1129,9 @@
     "D) Xato chiqmaydi"
    ],
    "correct_answer": "A",
-   "explanation": "Standart qiymatli parametrlar oddiylaridan **keyin** yozilishi kerak."
+   "explanation": "Standart qiymatli parametrlar oddiylaridan **keyin** yozilishi kerak.",
+   "family": 53,
+   "variant": 0
   },
   {
    "id": 54,
@@ -1042,7 +1148,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef qosh(element, royxat=[]):\n    royxat.append(element)\n    return royxat\n\nprint(qosh(1))\nprint(qosh(2))\n```",
    "code": "def qosh(element, royxat=[]):\n    royxat.append(element)\n    return royxat\n\nprint(qosh(1))\nprint(qosh(2))",
    "correct_answer": "[1]\n[1, 2]",
-   "explanation": "Standart roʻyxat funksiya yaratilganda **bir marta** yaratiladi va chaqiruvlar orasida saqlanib qoladi: [1], keyin [1, 2]."
+   "explanation": "Standart roʻyxat funksiya yaratilganda **bir marta** yaratiladi va chaqiruvlar orasida saqlanib qoladi: [1], keyin [1, 2].",
+   "family": 54,
+   "variant": 0
   },
   {
    "id": 55,
@@ -1058,7 +1166,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef qosh(element, royxat=None):\n    if royxat is None:\n        royxat = []\n    royxat.append(element)\n    return royxat\n\nprint(qosh(1))\nprint(qosh(2))\n```",
    "code": "def qosh(element, royxat=None):\n    if royxat is None:\n        royxat = []\n    royxat.append(element)\n    return royxat\n\nprint(qosh(1))\nprint(qosh(2))",
    "correct_answer": "[1]\n[2]",
-   "explanation": "Har chaqiruvda `None` tekshiriladi va yangi roʻyxat yaratiladi: [1] va [2]."
+   "explanation": "Har chaqiruvda `None` tekshiriladi va yangi roʻyxat yaratiladi: [1] va [2].",
+   "family": 55,
+   "variant": 0
   },
   {
    "id": 56,
@@ -1080,7 +1190,9 @@
     "D) 5"
    ],
    "correct_answer": "C",
-   "explanation": "`y` berilmadi — standart 10 ishlatiladi: 5 + 10."
+   "explanation": "`y` berilmadi — standart 10 ishlatiladi: 5 + 10.",
+   "family": 56,
+   "variant": 0
   },
   {
    "id": 57,
@@ -1096,7 +1208,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef f(a, b=2, c=3):\n    return a + b + c\n\nprint(f(1), f(1, 5), f(1, c=10))\n```",
    "code": "def f(a, b=2, c=3):\n    return a + b + c\n\nprint(f(1), f(1, 5), f(1, c=10))",
    "correct_answer": "6 9 13",
-   "explanation": "f(1) = 1 + 2 + 3 = 6; f(1, 5) = 1 + 5 + 3 = 9; f(1, c=10) = 1 + 2 + 10 = 13."
+   "explanation": "f(1) = 1 + 2 + 3 = 6; f(1, 5) = 1 + 5 + 3 = 9; f(1, c=10) = 1 + 2 + 10 = 13.",
+   "family": 57,
+   "variant": 0
   },
   {
    "id": 58,
@@ -1111,7 +1225,9 @@
    ],
    "question": "Standart qiymatli parametrlar oddiy parametrlardan keyin yoziladi.",
    "correct_answer": "True",
-   "explanation": "`def f(a, b=5):` toʻgʻri, `def f(a=5, b):` esa SyntaxError."
+   "explanation": "`def f(a, b=5):` toʻgʻri, `def f(a=5, b):` esa SyntaxError.",
+   "family": 58,
+   "variant": 0
   },
   {
    "id": 59,
@@ -1126,7 +1242,9 @@
    ],
    "question": "Standart qiymat har bir chaqiruvda qaytadan hisoblanadi.",
    "correct_answer": "False",
-   "explanation": "U funksiya yaratilganda **bir marta** hisoblanadi. Shuning uchun `[]` kabi oʻzgaruvchan standart qiymat xavfli."
+   "explanation": "U funksiya yaratilganda **bir marta** hisoblanadi. Shuning uchun `[]` kabi oʻzgaruvchan standart qiymat xavfli.",
+   "family": 59,
+   "variant": 0
   },
   {
    "id": 60,
@@ -1147,7 +1265,9 @@
     "D) `x` majburiy argumentga aylanadi"
    ],
    "correct_answer": "A",
-   "explanation": "Oʻzgaruvchan standart qiymat bir marta yaratiladi va barcha chaqiruvlarda ulashiladi; yechim — `None`."
+   "explanation": "Oʻzgaruvchan standart qiymat bir marta yaratiladi va barcha chaqiruvlarda ulashiladi; yechim — `None`.",
+   "family": 60,
+   "variant": 0
   },
   {
    "id": 61,
@@ -1168,7 +1288,9 @@
     "D) Roʻyxat oʻrniga satr ishlatish"
    ],
    "correct_answer": "A",
-   "explanation": "`None` har chaqiruvda tekshiriladi va kerak boʻlsa yangi roʻyxat yaratiladi."
+   "explanation": "`None` har chaqiruvda tekshiriladi va kerak boʻlsa yangi roʻyxat yaratiladi.",
+   "family": 61,
+   "variant": 0
   },
   {
    "id": 62,
@@ -1184,7 +1306,9 @@
    "question": "Boʻsh joyga nima yoziladi (har chaqiruvda yangi roʻyxat boshlanishi uchun)?\n\n```python\ndef qosh(element, royxat=____):\n    if royxat is None:\n        royxat = []\n    royxat.append(element)\n    return royxat\n\nprint(qosh(1))\nprint(qosh(2))\n```",
    "code": "def qosh(element, royxat=____):\n    if royxat is None:\n        royxat = []\n    royxat.append(element)\n    return royxat\n\nprint(qosh(1))\nprint(qosh(2))",
    "correct_answer": "None",
-   "explanation": "Standart qiymat `None` boʻlsa, funksiya ichida har safar yangi roʻyxat yaratiladi."
+   "explanation": "Standart qiymat `None` boʻlsa, funksiya ichida har safar yangi roʻyxat yaratiladi.",
+   "family": 62,
+   "variant": 0
   },
   {
    "id": 63,
@@ -1201,7 +1325,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef sana(n, jami=0):\n    jami += n\n    return jami\n\nprint(sana(5), sana(5))\n```",
    "code": "def sana(n, jami=0):\n    jami += n\n    return jami\n\nprint(sana(5), sana(5))",
    "correct_answer": "5 5",
-   "explanation": "`jami` — butun son (oʻzgarmas tur). `+=` yangi son yaratadi, standart qiymat esa oʻzgarmaydi: ikkala chaqiruv 5 beradi."
+   "explanation": "`jami` — butun son (oʻzgarmas tur). `+=` yangi son yaratadi, standart qiymat esa oʻzgarmaydi: ikkala chaqiruv 5 beradi.",
+   "family": 63,
+   "variant": 0
   },
   {
    "id": 64,
@@ -1217,7 +1343,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(\"x\", end=\"\")\nprint(\"y\")\n```",
    "code": "print(\"x\", end=\"\")\nprint(\"y\")",
    "correct_answer": "xy",
-   "explanation": "`end` ning standart qiymati — yangi qator. Uni `\"\"` ga almashtirsak, `x` va `y` bir qatorda chiqadi."
+   "explanation": "`end` ning standart qiymati — yangi qator. Uni `\"\"` ga almashtirsak, `x` va `y` bir qatorda chiqadi.",
+   "family": 64,
+   "variant": 0
   },
   {
    "id": 65,
@@ -1239,7 +1367,9 @@
     "D) NameError"
    ],
    "correct_answer": "C",
-   "explanation": "`x` ning standart qiymati yoʻq, u majburiy — berilmasa `TypeError`."
+   "explanation": "`x` ning standart qiymati yoʻq, u majburiy — berilmasa `TypeError`.",
+   "family": 65,
+   "variant": 0
   },
   {
    "id": 66,
@@ -1264,7 +1394,9 @@
     "A",
     "D"
    ],
-   "explanation": "10% chegirma: 45000. `foiz=20` → 40000; `minimum=48000` → 48000."
+   "explanation": "10% chegirma: 45000. `foiz=20` → 40000; `minimum=48000` → 48000.",
+   "family": 66,
+   "variant": 0
   },
   {
    "id": 67,
@@ -1285,7 +1417,9 @@
     "D) Xato chiqadi"
    ],
    "correct_answer": "A",
-   "explanation": "Oʻrnatilgan funksiyalarda ham standart qiymatlar bor: `sorted(reverse=False)`."
+   "explanation": "Oʻrnatilgan funksiyalarda ham standart qiymatlar bor: `sorted(reverse=False)`.",
+   "family": 67,
+   "variant": 0
   },
   {
    "id": 68,
@@ -1302,7 +1436,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef yigindi(*sonlar):\n    print(\"Kelganlar:\", sonlar)\n    return sum(sonlar)\n\nprint(yigindi(1, 2))\nprint(yigindi())\n```",
    "code": "def yigindi(*sonlar):\n    print(\"Kelganlar:\", sonlar)\n    return sum(sonlar)\n\nprint(yigindi(1, 2))\nprint(yigindi())",
    "correct_answer": "Kelganlar: (1, 2)\n3\nKelganlar: ()\n0",
-   "explanation": "`*sonlar` barcha argumentlarni **kortej** qilib yigʻadi: `(1, 2)`; argument berilmasa — boʻsh kortej `()` va yigʻindi 0."
+   "explanation": "`*sonlar` barcha argumentlarni **kortej** qilib yigʻadi: `(1, 2)`; argument berilmasa — boʻsh kortej `()` va yigʻindi 0.",
+   "family": 68,
+   "variant": 0
   },
   {
    "id": 69,
@@ -1319,7 +1455,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef profil(**malumot):\n    for kalit, qiymat in malumot.items():\n        print(f\"{kalit}: {qiymat}\")\n\nprofil(ism=\"Dilshod\", yosh=18, shahar=\"Andijon\")\n```",
    "code": "def profil(**malumot):\n    for kalit, qiymat in malumot.items():\n        print(f\"{kalit}: {qiymat}\")\n\nprofil(ism=\"Dilshod\", yosh=18, shahar=\"Andijon\")",
    "correct_answer": "ism: Dilshod\nyosh: 18\nshahar: Andijon",
-   "explanation": "`**malumot` kalitli argumentlarni lugʻatga yigʻadi; `items()` kalit va qiymat juftliklarini beradi — kiritish tartibida."
+   "explanation": "`**malumot` kalitli argumentlarni lugʻatga yigʻadi; `items()` kalit va qiymat juftliklarini beradi — kiritish tartibida.",
+   "family": 69,
+   "variant": 0
   },
   {
    "id": 70,
@@ -1341,7 +1479,9 @@
     "D) <class 'tuple'>"
    ],
    "correct_answer": "D",
-   "explanation": "`*args` qoʻshimcha argumentlarni kortej (`tuple`) qilib yigʻadi."
+   "explanation": "`*args` qoʻshimcha argumentlarni kortej (`tuple`) qilib yigʻadi.",
+   "family": 70,
+   "variant": 0
   },
   {
    "id": 71,
@@ -1363,7 +1503,9 @@
     "D) <class 'tuple'>"
    ],
    "correct_answer": "C",
-   "explanation": "`**kwargs` kalitli argumentlarni lugʻat (`dict`) qilib yigʻadi."
+   "explanation": "`**kwargs` kalitli argumentlarni lugʻat (`dict`) qilib yigʻadi.",
+   "family": 71,
+   "variant": 0
   },
   {
    "id": 72,
@@ -1385,7 +1527,9 @@
     "D) 3"
    ],
    "correct_answer": "D",
-   "explanation": "`1` — `a` ga ketadi, qolgan `2, 3, 4` — `args` ga: 3 ta."
+   "explanation": "`1` — `a` ga ketadi, qolgan `2, 3, 4` — `args` ga: 3 ta.",
+   "family": 72,
+   "variant": 0
   },
   {
    "id": 73,
@@ -1407,7 +1551,9 @@
     "D) 2"
    ],
    "correct_answer": "D",
-   "explanation": "Ikkita kalitli argument lugʻatda ikki yozuv hosil qiladi."
+   "explanation": "Ikkita kalitli argument lugʻatda ikki yozuv hosil qiladi.",
+   "family": 73,
+   "variant": 0
   },
   {
    "id": 74,
@@ -1425,7 +1571,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef buyurtma(mijoz, *mahsulotlar, yetkazish=False, **qoshimcha):\n    print(\"Mijoz:\", mijoz)\n    print(\"Mahsulotlar:\", \", \".join(mahsulotlar))\n    print(\"Yetkazish:\", yetkazish)\n    print(\"Qoʻshimcha:\", qoshimcha)\n\nbuyurtma(\"Aziza\", \"non\", \"sut\", yetkazish=True, izoh=\"tez\", qavat=3)\n```",
    "code": "def buyurtma(mijoz, *mahsulotlar, yetkazish=False, **qoshimcha):\n    print(\"Mijoz:\", mijoz)\n    print(\"Mahsulotlar:\", \", \".join(mahsulotlar))\n    print(\"Yetkazish:\", yetkazish)\n    print(\"Qoʻshimcha:\", qoshimcha)\n\nbuyurtma(\"Aziza\", \"non\", \"sut\", yetkazish=True, izoh=\"tez\", qavat=3)",
    "correct_answer": "Mijoz: Aziza\nMahsulotlar: non, sut\nYetkazish: True\nQoʻshimcha: {'izoh': 'tez', 'qavat': 3}",
-   "explanation": "`Aziza` — `mijoz`; `non`, `sut` — `*mahsulotlar`; `yetkazish` — kalit-faqat parametr; qolgan kalitlilar `qoshimcha` lugʻatiga tushadi."
+   "explanation": "`Aziza` — `mijoz`; `non`, `sut` — `*mahsulotlar`; `yetkazish` — kalit-faqat parametr; qolgan kalitlilar `qoshimcha` lugʻatiga tushadi.",
+   "family": 74,
+   "variant": 0
   },
   {
    "id": 75,
@@ -1442,7 +1590,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef toliq(ism, familiya):\n    return ism + \" \" + familiya\n\nqismlar = [\"Rustam\", \"Qodirov\"]\nprint(toliq(*qismlar))\nd = {\"familiya\": \"Saidova\", \"ism\": \"Nilufar\"}\nprint(toliq(**d))\n```",
    "code": "def toliq(ism, familiya):\n    return ism + \" \" + familiya\n\nqismlar = [\"Rustam\", \"Qodirov\"]\nprint(toliq(*qismlar))\nd = {\"familiya\": \"Saidova\", \"ism\": \"Nilufar\"}\nprint(toliq(**d))",
    "correct_answer": "Rustam Qodirov\nNilufar Saidova",
-   "explanation": "`*qismlar` roʻyxat elementlarini ketma-ket argument qiladi; `**d` esa kalitlarni parametr nomi sifatida beradi (tartib muhim emas)."
+   "explanation": "`*qismlar` roʻyxat elementlarini ketma-ket argument qiladi; `**d` esa kalitlarni parametr nomi sifatida beradi (tartib muhim emas).",
+   "family": 75,
+   "variant": 0
   },
   {
    "id": 76,
@@ -1458,7 +1608,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(*[1, 2, 3], sep=\" | \")\n```",
    "code": "print(*[1, 2, 3], sep=\" | \")",
    "correct_answer": "1 | 2 | 3",
-   "explanation": "`*` roʻyxatni alohida argumentlarga ochadi: `print(1, 2, 3, sep=\" | \")`."
+   "explanation": "`*` roʻyxatni alohida argumentlarga ochadi: `print(1, 2, 3, sep=\" | \")`.",
+   "family": 76,
+   "variant": 0
   },
   {
    "id": 77,
@@ -1475,7 +1627,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef f(*args, **kwargs):\n    print(args, kwargs)\n\nf(1, 2, x=3)\n```",
    "code": "def f(*args, **kwargs):\n    print(args, kwargs)\n\nf(1, 2, x=3)",
    "correct_answer": "(1, 2) {'x': 3}",
-   "explanation": "Pozitsion argumentlar kortejga, kalitlilar lugʻatga tushadi: `(1, 2)` va `{'x': 3}`."
+   "explanation": "Pozitsion argumentlar kortejga, kalitlilar lugʻatga tushadi: `(1, 2)` va `{'x': 3}`.",
+   "family": 77,
+   "variant": 0
   },
   {
    "id": 78,
@@ -1497,7 +1651,9 @@
     "D) [1, 2, 3]"
    ],
    "correct_answer": "C",
-   "explanation": "`*sonlar` roʻyxatni `1, 2, 3` argumentlariga ochadi: 1 + 2 + 3 = 6."
+   "explanation": "`*sonlar` roʻyxatni `1, 2, 3` argumentlariga ochadi: 1 + 2 + 3 = 6.",
+   "family": 78,
+   "variant": 0
   },
   {
    "id": 79,
@@ -1520,7 +1676,9 @@
     "D) 1 chiqadi"
    ],
    "correct_answer": "B",
-   "explanation": "`*args` faqat pozitsion argumentlarni yigʻadi; kalitli `a=1` uchun `**kwargs` kerak."
+   "explanation": "`*args` faqat pozitsion argumentlarni yigʻadi; kalitli `a=1` uchun `**kwargs` kerak.",
+   "family": 79,
+   "variant": 0
   },
   {
    "id": 80,
@@ -1542,7 +1700,9 @@
     "D) TypeError xatosi chiqadi"
    ],
    "correct_answer": "D",
-   "explanation": "`**kwargs` faqat kalitli argumentlarni qabul qiladi; pozitsion `1, 2` berilsa — `TypeError`."
+   "explanation": "`**kwargs` faqat kalitli argumentlarni qabul qiladi; pozitsion `1, 2` berilsa — `TypeError`.",
+   "family": 80,
+   "variant": 0
   },
   {
    "id": 81,
@@ -1564,7 +1724,9 @@
     "D) NameError"
    ],
    "correct_answer": "C",
-   "explanation": "`**kwargs` har doim eng oxirida turadi: tartib — oddiy → `*args` → kalit-faqat → `**kwargs`."
+   "explanation": "`**kwargs` har doim eng oxirida turadi: tartib — oddiy → `*args` → kalit-faqat → `**kwargs`.",
+   "family": 81,
+   "variant": 0
   },
   {
    "id": 82,
@@ -1580,7 +1742,9 @@
    "question": "Boʻsh joyga nima yoziladi (funksiya istalgancha son qabul qilishi uchun)?\n\n```python\ndef yigindi(____sonlar):\n    return sum(sonlar)\n\nprint(yigindi(1, 2, 3))\n```",
    "code": "def yigindi(____sonlar):\n    return sum(sonlar)\n\nprint(yigindi(1, 2, 3))",
    "correct_answer": "*",
-   "explanation": "`*sonlar` barcha pozitsion argumentlarni kortejga yigʻadi."
+   "explanation": "`*sonlar` barcha pozitsion argumentlarni kortejga yigʻadi.",
+   "family": 82,
+   "variant": 0
   },
   {
    "id": 83,
@@ -1596,7 +1760,9 @@
    "question": "Boʻsh joyga nima yoziladi (lugʻatni kalitli argumentlarga ochish uchun)?\n\n```python\ndef toliq(ism, familiya):\n    return ism + \" \" + familiya\n\nd = {\"ism\": \"Ali\", \"familiya\": \"Valiyev\"}\nprint(toliq(____d))\n```",
    "code": "def toliq(ism, familiya):\n    return ism + \" \" + familiya\n\nd = {\"ism\": \"Ali\", \"familiya\": \"Valiyev\"}\nprint(toliq(____d))",
    "correct_answer": "**",
-   "explanation": "`**d` lugʻat kalitlarini parametr nomlari sifatida beradi."
+   "explanation": "`**d` lugʻat kalitlarini parametr nomlari sifatida beradi.",
+   "family": 83,
+   "variant": 0
   },
   {
    "id": 84,
@@ -1612,7 +1778,9 @@
    ],
    "question": "`*args` qoʻshimcha pozitsion argumentlarni kortej qilib yigʻadi.",
    "correct_answer": "True",
-   "explanation": "Argument berilmasa, `args` boʻsh kortej `()` boʻladi."
+   "explanation": "Argument berilmasa, `args` boʻsh kortej `()` boʻladi.",
+   "family": 84,
+   "variant": 0
   },
   {
    "id": 85,
@@ -1627,7 +1795,9 @@
    ],
    "question": "`*args` va `**kwargs` nomlarini oʻzgartirish mumkin emas, aks holda ular ishlamaydi.",
    "correct_answer": "False",
-   "explanation": "`args` va `kwargs` — shunchaki odatiy nomlar. Muhimi — `*` va `**` belgisi: `*sonlar`, `**malumot` ham ishlaydi."
+   "explanation": "`args` va `kwargs` — shunchaki odatiy nomlar. Muhimi — `*` va `**` belgisi: `*sonlar`, `**malumot` ham ishlaydi.",
+   "family": 85,
+   "variant": 0
   },
   {
    "id": 86,
@@ -1648,7 +1818,9 @@
     "D) `**kwargs` → `*args` → oddiy parametrlar"
    ],
    "correct_answer": "B",
-   "explanation": "Tartib qat'iy: `a, *args, b=1, **kwargs`."
+   "explanation": "Tartib qat'iy: `a, *args, b=1, **kwargs`.",
+   "family": 86,
+   "variant": 0
   },
   {
    "id": 87,
@@ -1672,7 +1844,9 @@
     "A",
     "C"
    ],
-   "explanation": "`**kwargs` eng oxirida turishi kerak; undan keyin boshqa parametr yozib boʻlmaydi."
+   "explanation": "`**kwargs` eng oxirida turishi kerak; undan keyin boshqa parametr yozib boʻlmaydi.",
+   "family": 87,
+   "variant": 0
   },
   {
    "id": 88,
@@ -1689,7 +1863,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = \"global\"\n\ndef tashqi():\n    x = \"tashqi\"\n    def ichki():\n        x = \"ichki\"\n        print(x)\n    ichki()\n    print(x)\n\ntashqi()\nprint(x)\n```",
    "code": "x = \"global\"\n\ndef tashqi():\n    x = \"tashqi\"\n    def ichki():\n        x = \"ichki\"\n        print(x)\n    ichki()\n    print(x)\n\ntashqi()\nprint(x)",
    "correct_answer": "ichki\ntashqi\nglobal",
-   "explanation": "Har bir funksiya oʻzining `x` ini koʻradi: avval `ichki`, keyin `tashqi`, oxirida global `x`."
+   "explanation": "Har bir funksiya oʻzining `x` ini koʻradi: avval `ichki`, keyin `tashqi`, oxirida global `x`.",
+   "family": 88,
+   "variant": 0
   },
   {
    "id": 89,
@@ -1706,7 +1882,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nnarx = 10000\n\ndef chek():\n    soni = 3\n    def jami():\n        return narx * soni\n    return jami()\n\nprint(chek())\n```",
    "code": "narx = 10000\n\ndef chek():\n    soni = 3\n    def jami():\n        return narx * soni\n    return jami()\n\nprint(chek())",
    "correct_answer": "30000",
-   "explanation": "`jami` ichida `soni` — tashqi (E) funksiyadan, `narx` — global (G) sohadan topiladi: 10000 · 3."
+   "explanation": "`jami` ichida `soni` — tashqi (E) funksiyadan, `narx` — global (G) sohadan topiladi: 10000 · 3.",
+   "family": 89,
+   "variant": 0
   },
   {
    "id": 90,
@@ -1728,7 +1906,9 @@
     "D) 1"
    ],
    "correct_answer": "B",
-   "explanation": "`nonlocal` tufayli `bosish` tashqi `son` ni oʻzgartiradi; uch chaqiruvdan keyin u 3 ga teng."
+   "explanation": "`nonlocal` tufayli `bosish` tashqi `son` ni oʻzgartiradi; uch chaqiruvdan keyin u 3 ga teng.",
+   "family": 90,
+   "variant": 0
   },
   {
    "id": 91,
@@ -1750,7 +1930,9 @@
     "D) 70 chiqadi"
    ],
    "correct_answer": "A",
-   "explanation": "Funksiyada `balans` ga qiymat berilgani uchun Python uni butun funksiya boʻyicha **lokal** deb hisoblaydi — lekin oʻqishdan oldin qiymati yoʻq."
+   "explanation": "Funksiyada `balans` ga qiymat berilgani uchun Python uni butun funksiya boʻyicha **lokal** deb hisoblaydi — lekin oʻqishdan oldin qiymati yoʻq.",
+   "family": 91,
+   "variant": 0
   },
   {
    "id": 92,
@@ -1772,7 +1954,9 @@
     "D) NameError xatosi chiqadi"
    ],
    "correct_answer": "D",
-   "explanation": "`x` — `f` ning lokal oʻzgaruvchisi; funksiya tugagach u yoʻq boʻladi va tashqarida koʻrinmaydi."
+   "explanation": "`x` — `f` ning lokal oʻzgaruvchisi; funksiya tugagach u yoʻq boʻladi va tashqarida koʻrinmaydi.",
+   "family": 92,
+   "variant": 0
   },
   {
    "id": 93,
@@ -1788,7 +1972,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nhisob = 0\n\ndef oshir():\n    global hisob\n    hisob += 1\n\noshir()\noshir()\nprint(hisob)\n```",
    "code": "hisob = 0\n\ndef oshir():\n    global hisob\n    hisob += 1\n\noshir()\noshir()\nprint(hisob)",
    "correct_answer": "2",
-   "explanation": "`global hisob` tufayli funksiya tashqaridagi `hisob` ni oʻzgartiradi: ikki chaqiruv → 2."
+   "explanation": "`global hisob` tufayli funksiya tashqaridagi `hisob` ni oʻzgartiradi: ikki chaqiruv → 2.",
+   "family": 93,
+   "variant": 0
   },
   {
    "id": 94,
@@ -1804,7 +1990,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = 10\n\ndef f():\n    x = 20\n    print(x)\n\nf()\nprint(x)\n```",
    "code": "x = 10\n\ndef f():\n    x = 20\n    print(x)\n\nf()\nprint(x)",
    "correct_answer": "20\n10",
-   "explanation": "Funksiya ichidagi `x = 20` yangi **lokal** oʻzgaruvchi yaratadi; global `x` oʻzgarmaydi."
+   "explanation": "Funksiya ichidagi `x = 20` yangi **lokal** oʻzgaruvchi yaratadi; global `x` oʻzgarmaydi.",
+   "family": 94,
+   "variant": 0
   },
   {
    "id": 95,
@@ -1820,7 +2008,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nnarx = 5000\n\ndef jami():\n    return narx * 3\n\nprint(jami())\n```",
    "code": "narx = 5000\n\ndef jami():\n    return narx * 3\n\nprint(jami())",
    "correct_answer": "15000",
-   "explanation": "Oʻqish — erkin: funksiyada `narx` topilmasa, Python global sohaga qaraydi."
+   "explanation": "Oʻqish — erkin: funksiyada `narx` topilmasa, Python global sohaga qaraydi.",
+   "family": 95,
+   "variant": 0
   },
   {
    "id": 96,
@@ -1842,7 +2032,9 @@
     "D) ValueError"
    ],
    "correct_answer": "C",
-   "explanation": "`list` nomi roʻyxatga biriktirildi va oʻrnatilgan `list` funksiyasini yashirdi; roʻyxatni chaqirib boʻlmaydi."
+   "explanation": "`list` nomi roʻyxatga biriktirildi va oʻrnatilgan `list` funksiyasini yashirdi; roʻyxatni chaqirib boʻlmaydi.",
+   "family": 96,
+   "variant": 0
   },
   {
    "id": 97,
@@ -1864,7 +2056,9 @@
     "D) 3 chiqadi"
    ],
    "correct_answer": "C",
-   "explanation": "`sum = 0` oʻrnatilgan `sum` ni yashiradi; keyin `sum([1, 2])` — son chaqirilmoqda, bu `TypeError`."
+   "explanation": "`sum = 0` oʻrnatilgan `sum` ni yashiradi; keyin `sum([1, 2])` — son chaqirilmoqda, bu `TypeError`.",
+   "family": 97,
+   "variant": 0
   },
   {
    "id": 98,
@@ -1885,7 +2079,9 @@
     "D) Local → Enclosing → Global → Built-in"
    ],
    "correct_answer": "D",
-   "explanation": "Avval funksiyaning oʻzida, keyin oʻrab turgan funksiyada, keyin faylda, oxirida Pythonning oʻrnatilgan nomlarida qidiradi."
+   "explanation": "Avval funksiyaning oʻzida, keyin oʻrab turgan funksiyada, keyin faylda, oxirida Pythonning oʻrnatilgan nomlarida qidiradi.",
+   "family": 98,
+   "variant": 0
   },
   {
    "id": 99,
@@ -1900,7 +2096,9 @@
    ],
    "question": "Funksiya ichida yaratilgan oʻzgaruvchi funksiyadan tashqarida ham koʻrinadi.",
    "correct_answer": "False",
-   "explanation": "Lokal oʻzgaruvchi faqat funksiya ichida mavjud; tashqarida `NameError` chiqadi."
+   "explanation": "Lokal oʻzgaruvchi faqat funksiya ichida mavjud; tashqarida `NameError` chiqadi.",
+   "family": 99,
+   "variant": 0
   },
   {
    "id": 100,
@@ -1915,7 +2113,9 @@
    ],
    "question": "`nonlocal` kalit soʻzi oʻrab turuvchi (tashqi) funksiyadagi oʻzgaruvchini oʻzgartirishga imkon beradi.",
    "correct_answer": "True",
-   "explanation": "`global` — modul darajasidagi, `nonlocal` — tashqi funksiyadagi oʻzgaruvchi uchun."
+   "explanation": "`global` — modul darajasidagi, `nonlocal` — tashqi funksiyadagi oʻzgaruvchi uchun.",
+   "family": 100,
+   "variant": 0
   },
   {
    "id": 101,
@@ -1936,7 +2136,9 @@
     "D) Doim global deb"
    ],
    "correct_answer": "A",
-   "explanation": "Shu sababli qiymat berishdan oldin oʻqish `UnboundLocalError` ni beradi."
+   "explanation": "Shu sababli qiymat berishdan oldin oʻqish `UnboundLocalError` ni beradi.",
+   "family": 101,
+   "variant": 0
   },
   {
    "id": 102,
@@ -1952,7 +2154,9 @@
    "question": "Boʻsh joyga qaysi soʻz yoziladi (funksiya global `hisob` ni oʻzgartirishi uchun)?\n\n```python\nhisob = 0\n\ndef oshir():\n    ____ hisob\n    hisob += 1\n\noshir()\nprint(hisob)\n```",
    "code": "hisob = 0\n\ndef oshir():\n    ____ hisob\n    hisob += 1\n\noshir()\nprint(hisob)",
    "correct_answer": "global",
-   "explanation": "`global hisob` qatori Pythonga tashqaridagi `hisob` bilan ishlashni aytadi."
+   "explanation": "`global hisob` qatori Pythonga tashqaridagi `hisob` bilan ishlashni aytadi.",
+   "family": 102,
+   "variant": 0
   },
   {
    "id": 103,
@@ -1968,7 +2172,9 @@
    "question": "Boʻsh joyga qaysi soʻz yoziladi (ichki funksiya tashqi funksiyadagi `n` ni oʻzgartirishi uchun)?\n\n```python\ndef tashqi():\n    n = 0\n    def ichki():\n        ____ n\n        n += 5\n    ichki()\n    return n\n\nprint(tashqi())\n```",
    "code": "def tashqi():\n    n = 0\n    def ichki():\n        ____ n\n        n += 5\n    ichki()\n    return n\n\nprint(tashqi())",
    "correct_answer": "nonlocal",
-   "explanation": "`nonlocal n` — oʻrab turgan funksiyadagi `n` ni oʻzgartirish uchun."
+   "explanation": "`nonlocal n` — oʻrab turgan funksiyadagi `n` ni oʻzgartirish uchun.",
+   "family": 103,
+   "variant": 0
   },
   {
    "id": 104,
@@ -1992,7 +2198,9 @@
     "B",
     "C"
    ],
-   "explanation": "`len` va `print` Pythonning oʻzida bor; `narx` va `kvadrat` — foydalanuvchi nomlari (kodda `narx = 5000`, `def kvadrat(x): ...`)."
+   "explanation": "`len` va `print` Pythonning oʻzida bor; `narx` va `kvadrat` — foydalanuvchi nomlari (kodda `narx = 5000`, `def kvadrat(x): ...`).",
+   "family": 104,
+   "variant": 0
   },
   {
    "id": 105,
@@ -2008,7 +2216,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nx = 1\n\ndef f(x):\n    x += 1\n    return x\n\nprint(f(5), x)\n```",
    "code": "x = 1\n\ndef f(x):\n    x += 1\n    return x\n\nprint(f(5), x)",
    "correct_answer": "6 1",
-   "explanation": "Parametr `x` — funksiyaning lokal nomi: `5 + 1 = 6`. Global `x` esa 1 boʻlib qoladi."
+   "explanation": "Parametr `x` — funksiyaning lokal nomi: `5 + 1 = 6`. Global `x` esa 1 boʻlib qoladi.",
+   "family": 105,
+   "variant": 0
   },
   {
    "id": 106,
@@ -2031,7 +2241,9 @@
     "D) 1"
    ],
    "correct_answer": "A",
-   "explanation": "`ichki` da `a` topilmadi, Python tashqi (E) funksiyaga qaradi va 5 ni topdi: 5 + 1 = 6."
+   "explanation": "`ichki` da `a` topilmadi, Python tashqi (E) funksiyaga qaradi va 5 ni topdi: 5 + 1 = 6.",
+   "family": 106,
+   "variant": 0
   },
   {
    "id": 107,
@@ -2052,7 +2264,9 @@
     "D) Oʻrnatilgan `max` funksiyasini yashirib qoʻyadi va keyin `max(...)` ishlamay qoladi"
    ],
    "correct_answer": "D",
-   "explanation": "Built-in nomlarni oʻzgaruvchi nomi qilmang: `list`, `sum`, `max` nomlarini yashirib qoʻyish keyin xatolarga olib keladi."
+   "explanation": "Built-in nomlarni oʻzgaruvchi nomi qilmang: `list`, `sum`, `max` nomlarini yashirib qoʻyish keyin xatolarga olib keladi.",
+   "family": 107,
+   "variant": 0
   },
   {
    "id": 108,
@@ -2069,7 +2283,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nkvadrat = lambda x: x * x\nprint(kvadrat(6))\n\nqosh = lambda a, b: a + b\nprint(qosh(3, 4))\n```",
    "code": "kvadrat = lambda x: x * x\nprint(kvadrat(6))\n\nqosh = lambda a, b: a + b\nprint(qosh(3, 4))",
    "correct_answer": "36\n7",
-   "explanation": "`lambda x: x * x` — `return` siz natijani qaytaradigan bir qatorli funksiya: 36 va 7."
+   "explanation": "`lambda x: x * x` — `return` siz natijani qaytaradigan bir qatorli funksiya: 36 va 7.",
+   "family": 108,
+   "variant": 0
   },
   {
    "id": 109,
@@ -2085,7 +2301,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ntalabalar = [(\"Ali\", 85), (\"Vali\", 92), (\"Gani\", 78)]\nprint(sorted(talabalar, key=lambda t: t[1]))\n```",
    "code": "talabalar = [(\"Ali\", 85), (\"Vali\", 92), (\"Gani\", 78)]\nprint(sorted(talabalar, key=lambda t: t[1]))",
    "correct_answer": "[('Gani', 78), ('Ali', 85), ('Vali', 92)]",
-   "explanation": "`key=lambda t: t[1]` har bir juftlikning 2-elementi (ball) boʻyicha, oʻsish tartibida saralaydi."
+   "explanation": "`key=lambda t: t[1]` har bir juftlikning 2-elementi (ball) boʻyicha, oʻsish tartibida saralaydi.",
+   "family": 109,
+   "variant": 0
   },
   {
    "id": 110,
@@ -2101,7 +2319,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ntalabalar = [(\"Ali\", 85), (\"Vali\", 92), (\"Gani\", 78)]\nprint(sorted(talabalar, key=lambda t: t[1], reverse=True)[0])\n```",
    "code": "talabalar = [(\"Ali\", 85), (\"Vali\", 92), (\"Gani\", 78)]\nprint(sorted(talabalar, key=lambda t: t[1], reverse=True)[0])",
    "correct_answer": "('Vali', 92)",
-   "explanation": "Ball boʻyicha kamayish tartibida saralanib, birinchi (eng yuqori ball) element olinadi: `(\"Vali\", 92)`."
+   "explanation": "Ball boʻyicha kamayish tartibida saralanib, birinchi (eng yuqori ball) element olinadi: `(\"Vali\", 92)`.",
+   "family": 110,
+   "variant": 0
   },
   {
    "id": 111,
@@ -2118,7 +2338,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsozlar = [\"olma\", \"anor\", \"shaftoli\", \"uzum\"]\nprint(sorted(sozlar, key=len))\n```",
    "code": "sozlar = [\"olma\", \"anor\", \"shaftoli\", \"uzum\"]\nprint(sorted(sozlar, key=len))",
    "correct_answer": "['olma', 'anor', 'uzum', 'shaftoli']",
-   "explanation": "Soʻzlar uzunligi boʻyicha saralanadi (4, 4, 8, 4 → 4, 4, 4, 8). Teng uzunlikdagilar oldingi tartibini saqlaydi."
+   "explanation": "Soʻzlar uzunligi boʻyicha saralanadi (4, 4, 8, 4 → 4, 4, 4, 8). Teng uzunlikdagilar oldingi tartibini saqlaydi.",
+   "family": 111,
+   "variant": 0
   },
   {
    "id": 112,
@@ -2140,7 +2362,9 @@
     "D) uzum"
    ],
    "correct_answer": "C",
-   "explanation": "`max(..., key=len)` eng uzun soʻzni qaytaradi — `shaftoli` (8 harf). 8 — uzunlik, soʻzning oʻzi emas."
+   "explanation": "`max(..., key=len)` eng uzun soʻzni qaytaradi — `shaftoli` (8 harf). 8 — uzunlik, soʻzning oʻzi emas.",
+   "family": 112,
+   "variant": 0
   },
   {
    "id": 113,
@@ -2156,7 +2380,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nsozlar = [\"olma\", \"anor\", \"shaftoli\", \"uzum\"]\nprint(sorted(sozlar, key=lambda s: s[-1]))\n```",
    "code": "sozlar = [\"olma\", \"anor\", \"shaftoli\", \"uzum\"]\nprint(sorted(sozlar, key=lambda s: s[-1]))",
    "correct_answer": "['olma', 'shaftoli', 'uzum', 'anor']",
-   "explanation": "Kalit — soʻzning oxirgi harfi: olma → a, shaftoli → i, uzum → m, anor → r. Alifbo tartibi: a, i, m, r."
+   "explanation": "Kalit — soʻzning oxirgi harfi: olma → a, shaftoli → i, uzum → m, anor → r. Alifbo tartibi: a, i, m, r.",
+   "family": 113,
+   "variant": 0
   },
   {
    "id": 114,
@@ -2172,7 +2398,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\noyliklar = [(\"A\", 500), (\"B\", 900), (\"C\", 700)]\nprint(min(oyliklar, key=lambda t: t[1]))\n```",
    "code": "oyliklar = [(\"A\", 500), (\"B\", 900), (\"C\", 700)]\nprint(min(oyliklar, key=lambda t: t[1]))",
    "correct_answer": "('A', 500)",
-   "explanation": "`min` kalit boʻyicha eng kichigini topadi: 500 → `(\"A\", 500)`."
+   "explanation": "`min` kalit boʻyicha eng kichigini topadi: 500 → `(\"A\", 500)`.",
+   "family": 114,
+   "variant": 0
   },
   {
    "id": 115,
@@ -2188,7 +2416,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(list(map(lambda n: n * 2, [1, 2, 3])))\n```",
    "code": "print(list(map(lambda n: n * 2, [1, 2, 3])))",
    "correct_answer": "[2, 4, 6]",
-   "explanation": "`map` har bir elementga lambdani qoʻllaydi; `list(...)` natijani roʻyxatga aylantiradi."
+   "explanation": "`map` har bir elementga lambdani qoʻllaydi; `list(...)` natijani roʻyxatga aylantiradi.",
+   "family": 115,
+   "variant": 0
   },
   {
    "id": 116,
@@ -2204,7 +2434,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nnarxlar = [10000, 25000, 8000]\nprint(list(filter(lambda n: n > 9000, narxlar)))\n```",
    "code": "narxlar = [10000, 25000, 8000]\nprint(list(filter(lambda n: n > 9000, narxlar)))",
    "correct_answer": "[10000, 25000]",
-   "explanation": "`filter` faqat shart rost boʻlgan elementlarni qoldiradi: 10000 va 25000."
+   "explanation": "`filter` faqat shart rost boʻlgan elementlarni qoldiradi: 10000 va 25000.",
+   "family": 116,
+   "variant": 0
   },
   {
    "id": 117,
@@ -2220,7 +2452,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nholat = lambda ball: \"oʻtdi\" if ball >= 60 else \"yiqildi\"\nprint(holat(72), holat(40))\n```",
    "code": "holat = lambda ball: \"oʻtdi\" if ball >= 60 else \"yiqildi\"\nprint(holat(72), holat(40))",
    "correct_answer": "oʻtdi yiqildi",
-   "explanation": "Lambda ichida ternar operator ishlatish mumkin: 72 ≥ 60 → `oʻtdi`, 40 → `yiqildi`."
+   "explanation": "Lambda ichida ternar operator ishlatish mumkin: 72 ≥ 60 → `oʻtdi`, 40 → `yiqildi`.",
+   "family": 117,
+   "variant": 0
   },
   {
    "id": 118,
@@ -2242,7 +2476,9 @@
     "D) TypeError"
    ],
    "correct_answer": "A",
-   "explanation": "Lambda faqat **bitta ifoda** qabul qiladi; `if` bloki va `return` yozib boʻlmaydi."
+   "explanation": "Lambda faqat **bitta ifoda** qabul qiladi; `if` bloki va `return` yozib boʻlmaydi.",
+   "family": 118,
+   "variant": 0
   },
   {
    "id": 119,
@@ -2264,7 +2500,9 @@
     "D) NameError"
    ],
    "correct_answer": "A",
-   "explanation": "Lambda ham oddiy funksiya kabi argumentlar sonini tekshiradi: 2 ta kerak, 1 ta berildi."
+   "explanation": "Lambda ham oddiy funksiya kabi argumentlar sonini tekshiradi: 2 ta kerak, 1 ta berildi.",
+   "family": 119,
+   "variant": 0
   },
   {
    "id": 120,
@@ -2286,7 +2524,9 @@
     "D) 10"
    ],
    "correct_answer": "D",
-   "explanation": "Lambdada ham standart qiymat mumkin: `y` = 2, demak 5 · 2 = 10."
+   "explanation": "Lambdada ham standart qiymat mumkin: `y` = 2, demak 5 · 2 = 10.",
+   "family": 120,
+   "variant": 0
   },
   {
    "id": 121,
@@ -2308,7 +2548,9 @@
     "D) 1"
    ],
    "correct_answer": "A",
-   "explanation": "Lambdani nomsiz ham darrov chaqirish mumkin: 4 + 1 = 5."
+   "explanation": "Lambdani nomsiz ham darrov chaqirish mumkin: 4 + 1 = 5.",
+   "family": 121,
+   "variant": 0
   },
   {
    "id": 122,
@@ -2330,7 +2572,9 @@
     "D) [3, 1, 2]"
    ],
    "correct_answer": "B",
-   "explanation": "Kalit `-x`: -3, -1, -2 → eng kichigi (-3) birinchi. Asl qiymatlar kamayish tartibida chiqadi."
+   "explanation": "Kalit `-x`: -3, -1, -2 → eng kichigi (-3) birinchi. Asl qiymatlar kamayish tartibida chiqadi.",
+   "family": 122,
+   "variant": 0
   },
   {
    "id": 123,
@@ -2345,7 +2589,9 @@
    ],
    "question": "Lambda natijani `return` yozmasdan avtomatik qaytaradi.",
    "correct_answer": "True",
-   "explanation": "`lambda args: ifoda` — ifoda natijasi qaytariladi."
+   "explanation": "`lambda args: ifoda` — ifoda natijasi qaytariladi.",
+   "family": 123,
+   "variant": 0
   },
   {
    "id": 124,
@@ -2360,7 +2606,9 @@
    ],
    "question": "Lambda ichida `for` va `while` bloklarini yozish mumkin.",
    "correct_answer": "False",
-   "explanation": "Lambda — bitta ifoda. Murakkab mantiq uchun oddiy `def` yoziladi."
+   "explanation": "Lambda — bitta ifoda. Murakkab mantiq uchun oddiy `def` yoziladi.",
+   "family": 124,
+   "variant": 0
   },
   {
    "id": 125,
@@ -2382,7 +2630,9 @@
     "D) `sorted`, `max`, `min` ning `key=` argumentida, `map`, `filter` bilan"
    ],
    "correct_answer": "D",
-   "explanation": "Lambda koʻpincha boshqa funksiyaga bir martalik qoida sifatida beriladi."
+   "explanation": "Lambda koʻpincha boshqa funksiyaga bir martalik qoida sifatida beriladi.",
+   "family": 125,
+   "variant": 0
   },
   {
    "id": 126,
@@ -2403,7 +2653,9 @@
     "D) Global oʻzgaruvchi ishlatishni"
    ],
    "correct_answer": "B",
-   "explanation": "Lambda — bir martalik joylar uchun; nomli funksiya kerak boʻlsa `def` yaxshiroq."
+   "explanation": "Lambda — bir martalik joylar uchun; nomli funksiya kerak boʻlsa `def` yaxshiroq.",
+   "family": 126,
+   "variant": 0
   },
   {
    "id": 127,
@@ -2419,7 +2671,9 @@
    "question": "Boʻsh joyga nima yoziladi (soʻzlar uzunligi boʻyicha saralash uchun)?\n\n```python\nprint(sorted([\"bb\", \"a\", \"ccc\"], key=____))\n```",
    "code": "print(sorted([\"bb\", \"a\", \"ccc\"], key=____))",
    "correct_answer": "len",
-   "explanation": "`key=len` — har bir soʻzning uzunligi boʻyicha saralaydi."
+   "explanation": "`key=len` — har bir soʻzning uzunligi boʻyicha saralaydi.",
+   "family": 127,
+   "variant": 0
   },
   {
    "id": 128,
@@ -2435,7 +2689,9 @@
    "question": "Boʻsh joyga qaysi kalit soʻz yoziladi (nomsiz funksiya yaratish uchun)?\n\n```python\nkvadrat = ____ x: x * x\nprint(kvadrat(5))\n```",
    "code": "kvadrat = ____ x: x * x\nprint(kvadrat(5))",
    "correct_answer": "lambda",
-   "explanation": "`lambda x: x * x` — nomsiz funksiya."
+   "explanation": "`lambda x: x * x` — nomsiz funksiya.",
+   "family": 128,
+   "variant": 0
   },
   {
    "id": 129,
@@ -2459,7 +2715,9 @@
     "A",
     "D"
    ],
-   "explanation": "5 + 7 = 12 va 10 + 2 = 12. Boshqalari: 13 va 7."
+   "explanation": "5 + 7 = 12 va 10 + 2 = 12. Boshqalari: 13 va 7.",
+   "family": 129,
+   "variant": 0
   },
   {
    "id": 130,
@@ -2480,7 +2738,9 @@
     "D) `kvadrat = x * x`"
    ],
    "correct_answer": "B",
-   "explanation": "Lambda `return` ni avtomatik bajaradi — bu `return x * x` bilan yozilgan `def` ga teng."
+   "explanation": "Lambda `return` ni avtomatik bajaradi — bu `return x * x` bilan yozilgan `def` ga teng.",
+   "family": 130,
+   "variant": 0
   },
   {
    "id": 131,
@@ -2497,7 +2757,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef faktorial(n):\n    if n <= 1:\n        return 1\n    return n * faktorial(n - 1)\n\nprint(faktorial(5))\n```",
    "code": "def faktorial(n):\n    if n <= 1:\n        return 1\n    return n * faktorial(n - 1)\n\nprint(faktorial(5))",
    "correct_answer": "120",
-   "explanation": "5! = 5 · 4 · 3 · 2 · 1 = 120. `n <= 1` — asos holat, `n * faktorial(n - 1)` — rekursiv qadam."
+   "explanation": "5! = 5 · 4 · 3 · 2 · 1 = 120. `n <= 1` — asos holat, `n * faktorial(n - 1)` — rekursiv qadam.",
+   "family": 131,
+   "variant": 0
   },
   {
    "id": 132,
@@ -2519,7 +2781,9 @@
     "D) 36"
    ],
    "correct_answer": "A",
-   "explanation": "6! = 6 · 5! = 6 · 120 = 720."
+   "explanation": "6! = 6 · 5! = 6 · 120 = 720.",
+   "family": 132,
+   "variant": 0
   },
   {
    "id": 133,
@@ -2541,7 +2805,9 @@
     "D) Xato chiqadi"
    ],
    "correct_answer": "C",
-   "explanation": "`n = 1` darrov asos holatga tushadi va 1 qaytadi — rekursiv qadam bajarilmaydi."
+   "explanation": "`n = 1` darrov asos holatga tushadi va 1 qaytadi — rekursiv qadam bajarilmaydi.",
+   "family": 133,
+   "variant": 0
   },
   {
    "id": 134,
@@ -2557,7 +2823,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef sana(n):\n    if n == 0:\n        print(\"Start!\")\n        return\n    print(n)\n    sana(n - 1)\n\nsana(3)\n```",
    "code": "def sana(n):\n    if n == 0:\n        print(\"Start!\")\n        return\n    print(n)\n    sana(n - 1)\n\nsana(3)",
    "correct_answer": "3\n2\n1\nStart!",
-   "explanation": "Avval `n` chop etiladi, keyin `sana(n - 1)` chaqiriladi: 3, 2, 1, soʻng asos holatda `Start!`."
+   "explanation": "Avval `n` chop etiladi, keyin `sana(n - 1)` chaqiriladi: 3, 2, 1, soʻng asos holatda `Start!`.",
+   "family": 134,
+   "variant": 0
   },
   {
    "id": 135,
@@ -2574,7 +2842,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef f(n):\n    if n == 0:\n        return\n    f(n - 1)\n    print(n)\n\nf(3)\n```",
    "code": "def f(n):\n    if n == 0:\n        return\n    f(n - 1)\n    print(n)\n\nf(3)",
    "correct_answer": "1\n2\n3",
-   "explanation": "`print` rekursiv chaqiruvdan **keyin** turibdi: avval eng chuqur chaqiruv tugaydi, shuning uchun 1, 2, 3 chiqadi."
+   "explanation": "`print` rekursiv chaqiruvdan **keyin** turibdi: avval eng chuqur chaqiruv tugaydi, shuning uchun 1, 2, 3 chiqadi.",
+   "family": 135,
+   "variant": 0
   },
   {
    "id": 136,
@@ -2590,7 +2860,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef raqam_yigindi(n):\n    if n < 10:\n        return n\n    return n % 10 + raqam_yigindi(n // 10)\n\nprint(raqam_yigindi(9875))\n```",
    "code": "def raqam_yigindi(n):\n    if n < 10:\n        return n\n    return n % 10 + raqam_yigindi(n // 10)\n\nprint(raqam_yigindi(9875))",
    "correct_answer": "29",
-   "explanation": "9875 → 5 + (987 → 7 + (98 → 8 + 9)) = 29. `n % 10` — oxirgi raqam, `n // 10` — qolgani."
+   "explanation": "9875 → 5 + (987 → 7 + (98 → 8 + 9)) = 29. `n % 10` — oxirgi raqam, `n // 10` — qolgani.",
+   "family": 136,
+   "variant": 0
   },
   {
    "id": 137,
@@ -2606,7 +2878,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef f(n):\n    if n < 10:\n        return n\n    return n % 10 + f(n // 10)\n\nprint(f(407))\n```",
    "code": "def f(n):\n    if n < 10:\n        return n\n    return n % 10 + f(n // 10)\n\nprint(f(407))",
    "correct_answer": "11",
-   "explanation": "7 + f(40) = 7 + (0 + f(4)) = 7 + 0 + 4 = 11."
+   "explanation": "7 + f(40) = 7 + (0 + f(4)) = 7 + 0 + 4 = 11.",
+   "family": 137,
+   "variant": 0
   },
   {
    "id": 138,
@@ -2622,7 +2896,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint([fib(i) for i in range(10)])\n```",
    "code": "def fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint([fib(i) for i in range(10)])",
    "correct_answer": "[0, 1, 1, 2, 3, 5, 8, 13, 21, 34]",
-   "explanation": "Har bir son oldingi ikkitasining yigʻindisi: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34."
+   "explanation": "Har bir son oldingi ikkitasining yigʻindisi: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34.",
+   "family": 138,
+   "variant": 0
   },
   {
    "id": 139,
@@ -2645,7 +2921,9 @@
     "D) Xato chiqadi"
    ],
    "correct_answer": "B",
-   "explanation": "4 + 3 + 2 + 1 + 0 = 10 (faktorial emas — koʻpaytirish emas, qoʻshish)."
+   "explanation": "4 + 3 + 2 + 1 + 0 = 10 (faktorial emas — koʻpaytirish emas, qoʻshish).",
+   "family": 139,
+   "variant": 0
   },
   {
    "id": 140,
@@ -2667,7 +2945,9 @@
     "D) 1"
    ],
    "correct_answer": "B",
-   "explanation": "Har bir qadam bitta raqamni \"yeydi\" va 1 qoʻshadi: 1234 → 123 → 12 → 1 → 0, jami 4 qadam."
+   "explanation": "Har bir qadam bitta raqamni \"yeydi\" va 1 qoʻshadi: 1234 → 123 → 12 → 1 → 0, jami 4 qadam.",
+   "family": 140,
+   "variant": 0
   },
   {
    "id": 141,
@@ -2684,7 +2964,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef teskari(s):\n    if len(s) <= 1:\n        return s\n    return teskari(s[1:]) + s[0]\n\nprint(teskari(\"salom\"))\n```",
    "code": "def teskari(s):\n    if len(s) <= 1:\n        return s\n    return teskari(s[1:]) + s[0]\n\nprint(teskari(\"salom\"))",
    "correct_answer": "molas",
-   "explanation": "Birinchi harf oxiriga qoʻyiladi, qolgani rekursiv teskarilanadi: \"salom\" → \"molas\"."
+   "explanation": "Birinchi harf oxiriga qoʻyiladi, qolgani rekursiv teskarilanadi: \"salom\" → \"molas\".",
+   "family": 141,
+   "variant": 0
   },
   {
    "id": 142,
@@ -2707,7 +2989,9 @@
     "D) SyntaxError"
    ],
    "correct_answer": "C",
-   "explanation": "Asos holat yoʻq — chaqiruvlar cheksiz davom etmoqchi, Python esa chuqurlikni cheklaydi va `RecursionError` beradi."
+   "explanation": "Asos holat yoʻq — chaqiruvlar cheksiz davom etmoqchi, Python esa chuqurlikni cheklaydi va `RecursionError` beradi.",
+   "family": 142,
+   "variant": 0
   },
   {
    "id": 143,
@@ -2729,7 +3013,9 @@
     "D) ValueError"
    ],
    "correct_answer": "B",
-   "explanation": "`-1` dan boshlab n kamayib boraveradi va hech qachon 0 ga yetmaydi — asos holatga erishilmaydi."
+   "explanation": "`-1` dan boshlab n kamayib boraveradi va hech qachon 0 ga yetmaydi — asos holatga erishilmaydi.",
+   "family": 143,
+   "variant": 0
   },
   {
    "id": 144,
@@ -2744,7 +3030,9 @@
    ],
    "question": "Har bir rekursiv funksiyada toʻxtash sharti — asos holat boʻlishi shart.",
    "correct_answer": "True",
-   "explanation": "Asos holatsiz funksiya oʻzini cheksiz chaqiradi va `RecursionError` beradi."
+   "explanation": "Asos holatsiz funksiya oʻzini cheksiz chaqiradi va `RecursionError` beradi.",
+   "family": 144,
+   "variant": 0
   },
   {
    "id": 145,
@@ -2759,7 +3047,9 @@
    ],
    "question": "Python rekursiya chuqurligini cheklaydi (odatda taxminan 1000 ta chaqiruv).",
    "correct_answer": "True",
-   "explanation": "Cheklov cheksiz rekursiya xotirani toʻldirib yubormasligi uchun mavjud."
+   "explanation": "Cheklov cheksiz rekursiya xotirani toʻldirib yubormasligi uchun mavjud.",
+   "family": 145,
+   "variant": 0
   },
   {
    "id": 146,
@@ -2774,7 +3064,9 @@
    ],
    "question": "Rekursiv `fib` katta `n` uchun ham juda tez ishlaydi.",
    "correct_answer": "False",
-   "explanation": "Bir xil qiymatlar qayta-qayta hisoblanadi — `fib(35)` millionlab chaqiruv qiladi."
+   "explanation": "Bir xil qiymatlar qayta-qayta hisoblanadi — `fib(35)` millionlab chaqiruv qiladi.",
+   "family": 146,
+   "variant": 0
   },
   {
    "id": 147,
@@ -2795,7 +3087,9 @@
     "D) Funksiya nomi"
    ],
    "correct_answer": "B",
-   "explanation": "Asos holat — rekursiya qachon tugashini belgilaydi."
+   "explanation": "Asos holat — rekursiya qachon tugashini belgilaydi.",
+   "family": 147,
+   "variant": 0
   },
   {
    "id": 148,
@@ -2816,7 +3110,9 @@
     "D) Python rekursiyani qoʻllab-quvvatlamaydi"
    ],
    "correct_answer": "C",
-   "explanation": "Chaqiruvlar daraxti juda kengayadi, oraliq natijalar esa eslab qolinmaydi."
+   "explanation": "Chaqiruvlar daraxti juda kengayadi, oraliq natijalar esa eslab qolinmaydi.",
+   "family": 148,
+   "variant": 0
   },
   {
    "id": 149,
@@ -2837,7 +3133,9 @@
     "D) Xatolarni yashiradi"
    ],
    "correct_answer": "B",
-   "explanation": "Bu usul memoization deyiladi va `fib` ni keskin tezlashtiradi."
+   "explanation": "Bu usul memoization deyiladi va `fib` ni keskin tezlashtiradi.",
+   "family": 149,
+   "variant": 0
   },
   {
    "id": 150,
@@ -2854,7 +3152,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nfrom functools import lru_cache\n\n@lru_cache(maxsize=None)\ndef fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint(fib(30))\n```",
    "code": "from functools import lru_cache\n\n@lru_cache(maxsize=None)\ndef fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint(fib(30))",
    "correct_answer": "832040",
-   "explanation": "`lru_cache` bilan har bir `fib(k)` bir marta hisoblanadi, shuning uchun katta `n` ham tez: `fib(30)` = 832040."
+   "explanation": "`lru_cache` bilan har bir `fib(k)` bir marta hisoblanadi, shuning uchun katta `n` ham tez: `fib(30)` = 832040.",
+   "family": 150,
+   "variant": 0
   },
   {
    "id": 151,
@@ -2870,7 +3170,9 @@
    "question": "Boʻsh joyga nima yoziladi (asos holatda qaytariladigan qiymat)?\n\n```python\ndef yig(n):\n    if n == 0:\n        return ____\n    return n + yig(n - 1)\n\nprint(yig(3))\n```",
    "code": "def yig(n):\n    if n == 0:\n        return ____\n    return n + yig(n - 1)\n\nprint(yig(3))",
    "correct_answer": "0",
-   "explanation": "Boʻsh yigʻindi 0: 3 + 2 + 1 + 0 = 6. Boshqa qiymat natijani buzadi."
+   "explanation": "Boʻsh yigʻindi 0: 3 + 2 + 1 + 0 = 6. Boshqa qiymat natijani buzadi.",
+   "family": 151,
+   "variant": 0
   },
   {
    "id": 152,
@@ -2887,7 +3189,9 @@
    "question": "Boʻsh joyga nima yoziladi (funksiya oʻzini chaqirishi uchun)?\n\n```python\ndef faktorial(n):\n    if n <= 1:\n        return 1\n    return n * ____(n - 1)\n\nprint(faktorial(5))\n```",
    "code": "def faktorial(n):\n    if n <= 1:\n        return 1\n    return n * ____(n - 1)\n\nprint(faktorial(5))",
    "correct_answer": "faktorial",
-   "explanation": "Rekursiv qadamda funksiya oʻz nomi bilan, kichikroq argument bilan chaqiriladi."
+   "explanation": "Rekursiv qadamda funksiya oʻz nomi bilan, kichikroq argument bilan chaqiriladi.",
+   "family": 152,
+   "variant": 0
   },
   {
    "id": 153,
@@ -2912,7 +3216,9 @@
     "A",
     "C"
    ],
-   "explanation": "3! = 6 va 1 + 2 + 3 = 6. `faktorial(4)` = 24, `yig(4)` = 10."
+   "explanation": "3! = 6 va 1 + 2 + 3 = 6. `faktorial(4)` = 24, `yig(4)` = 10.",
+   "family": 153,
+   "variant": 0
   },
   {
    "id": 154,
@@ -2929,7 +3235,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef sanoq(n):\n    i = 1\n    while i <= n:\n        yield i\n        i += 1\n\nfor x in sanoq(4):\n    print(x, end=\" \")\n```",
    "code": "def sanoq(n):\n    i = 1\n    while i <= n:\n        yield i\n        i += 1\n\nfor x in sanoq(4):\n    print(x, end=\" \")",
    "correct_answer": "1 2 3 4",
-   "explanation": "Generator qiymatlarni birma-bir beradi: `for` sikli har safar keyingisini soʻraydi — 1 2 3 4."
+   "explanation": "Generator qiymatlarni birma-bir beradi: `for` sikli har safar keyingisini soʻraydi — 1 2 3 4.",
+   "family": 154,
+   "variant": 0
   },
   {
    "id": 155,
@@ -2946,7 +3254,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef gen():\n    print(\"1-qadam\")\n    yield \"A\"\n    print(\"2-qadam\")\n    yield \"B\"\n\ng = gen()\nprint(next(g))\nprint(next(g))\n```",
    "code": "def gen():\n    print(\"1-qadam\")\n    yield \"A\"\n    print(\"2-qadam\")\n    yield \"B\"\n\ng = gen()\nprint(next(g))\nprint(next(g))",
    "correct_answer": "1-qadam\nA\n2-qadam\nB",
-   "explanation": "`yield` qiymat berib funksiyani pauza qiladi. Birinchi `next` — `1-qadam` va `A`; ikkinchisi to'xtagan joyidan davom etadi — `2-qadam` va `B`."
+   "explanation": "`yield` qiymat berib funksiyani pauza qiladi. Birinchi `next` — `1-qadam` va `A`; ikkinchisi to'xtagan joyidan davom etadi — `2-qadam` va `B`.",
+   "family": 155,
+   "variant": 0
   },
   {
    "id": 156,
@@ -2968,7 +3278,9 @@
     "D) tayyor"
    ],
    "correct_answer": "D",
-   "explanation": "Generator funksiyasini chaqirish kodni **ishga tushirmaydi** — faqat generator obyektini yaratadi. `next` yoki sikl kerak."
+   "explanation": "Generator funksiyasini chaqirish kodni **ishga tushirmaydi** — faqat generator obyektini yaratadi. `next` yoki sikl kerak.",
+   "family": 156,
+   "variant": 0
   },
   {
    "id": 157,
@@ -2991,7 +3303,9 @@
     "D) Xato chiqadi"
    ],
    "correct_answer": "A",
-   "explanation": "1 + 4 + 9 = 14. Generator ifodasi qiymatlarni `sum` ga birma-bir uzatadi."
+   "explanation": "1 + 4 + 9 = 14. Generator ifodasi qiymatlarni `sum` ga birma-bir uzatadi.",
+   "family": 157,
+   "variant": 0
   },
   {
    "id": 158,
@@ -3007,7 +3321,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(sum(x * x for x in range(1, 11)))\n```",
    "code": "print(sum(x * x for x in range(1, 11)))",
    "correct_answer": "385",
-   "explanation": "1² + 2² + … + 10² = 385."
+   "explanation": "1² + 2² + … + 10² = 385.",
+   "family": 158,
+   "variant": 0
   },
   {
    "id": 159,
@@ -3023,7 +3339,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(max(len(s) for s in [\"olma\", \"shaftoli\", \"nok\"]))\n```",
    "code": "print(max(len(s) for s in [\"olma\", \"shaftoli\", \"nok\"]))",
    "correct_answer": "8",
-   "explanation": "Soʻzlar uzunliklari 4, 8, 3 — eng kattasi 8."
+   "explanation": "Soʻzlar uzunliklari 4, 8, 3 — eng kattasi 8.",
+   "family": 159,
+   "variant": 0
   },
   {
    "id": 160,
@@ -3039,7 +3357,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef toq_sonlar():\n    n = 1\n    while True:\n        yield n\n        n += 2\n\ng = toq_sonlar()\nprint([next(g) for _ in range(5)])\n```",
    "code": "def toq_sonlar():\n    n = 1\n    while True:\n        yield n\n        n += 2\n\ng = toq_sonlar()\nprint([next(g) for _ in range(5)])",
    "correct_answer": "[1, 3, 5, 7, 9]",
-   "explanation": "Generator cheksiz, lekin faqat 5 marta `next` chaqirildi: 1, 3, 5, 7, 9."
+   "explanation": "Generator cheksiz, lekin faqat 5 marta `next` chaqirildi: 1, 3, 5, 7, 9.",
+   "family": 160,
+   "variant": 0
   },
   {
    "id": 161,
@@ -3062,7 +3382,9 @@
     "D) 3"
    ],
    "correct_answer": "C",
-   "explanation": "Uchinchi `next` uchinchi toq sonni beradi: 1, 3, 5. (Birinchi ikkitasi natijasi ishlatilmadi, lekin generator oldinga siljidi.)"
+   "explanation": "Uchinchi `next` uchinchi toq sonni beradi: 1, 3, 5. (Birinchi ikkitasi natijasi ishlatilmadi, lekin generator oldinga siljidi.)",
+   "family": 161,
+   "variant": 0
   },
   {
    "id": 162,
@@ -3079,7 +3401,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef fibonachchi():\n    a, b = 0, 1\n    while True:\n        yield a\n        a, b = b, a + b\n\nfor f in fibonachchi():\n    if f > 50:\n        break\n    print(f, end=\" \")\n```",
    "code": "def fibonachchi():\n    a, b = 0, 1\n    while True:\n        yield a\n        a, b = b, a + b\n\nfor f in fibonachchi():\n    if f > 50:\n        break\n    print(f, end=\" \")",
    "correct_answer": "0 1 1 2 3 5 8 13 21 34",
-   "explanation": "Cheksiz generatordan `break` bilan chiqiladi: 50 dan oshmagan Fibonachchi sonlari chop etiladi."
+   "explanation": "Cheksiz generatordan `break` bilan chiqiladi: 50 dan oshmagan Fibonachchi sonlari chop etiladi.",
+   "family": 162,
+   "variant": 0
   },
   {
    "id": 163,
@@ -3095,7 +3419,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ng = (x for x in range(3))\nprint(list(g))\nprint(list(g))\n```",
    "code": "g = (x for x in range(3))\nprint(list(g))\nprint(list(g))",
    "correct_answer": "[0, 1, 2]\n[]",
-   "explanation": "Generator bir marta sarflanadi: birinchi `list` hamma qiymatni oladi, ikkinchisida generator boʻsh — `[]`."
+   "explanation": "Generator bir marta sarflanadi: birinchi `list` hamma qiymatni oladi, ikkinchisida generator boʻsh — `[]`.",
+   "family": 163,
+   "variant": 0
   },
   {
    "id": 164,
@@ -3118,7 +3444,9 @@
     "D) 1"
    ],
    "correct_answer": "A",
-   "explanation": "Birinchi `next` 1, ikkinchisi 2 ni beradi: 1 + 2 = 3."
+   "explanation": "Birinchi `next` 1, ikkinchisi 2 ni beradi: 1 + 2 = 3.",
+   "family": 164,
+   "variant": 0
   },
   {
    "id": 165,
@@ -3141,7 +3469,9 @@
     "D) 0 0"
    ],
    "correct_answer": "B",
-   "explanation": "`range(5)` ni 0 dan boshlab beradi: birinchi `next` — 0, ikkinchisi — 1."
+   "explanation": "`range(5)` ni 0 dan boshlab beradi: birinchi `next` — 0, ikkinchisi — 1.",
+   "family": 165,
+   "variant": 0
   },
   {
    "id": 166,
@@ -3158,7 +3488,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\nprint(sum(x for x in range(1, 6) if x % 2 == 1))\n```",
    "code": "print(sum(x for x in range(1, 6) if x % 2 == 1))",
    "correct_answer": "9",
-   "explanation": "Faqat toq sonlar: 1 + 3 + 5 = 9. Generator ifodasiga `if` sharti qoʻshish mumkin."
+   "explanation": "Faqat toq sonlar: 1 + 3 + 5 = 9. Generator ifodasiga `if` sharti qoʻshish mumkin.",
+   "family": 166,
+   "variant": 0
   },
   {
    "id": 167,
@@ -3176,7 +3508,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef sanoq(n):\n    i = 1\n    while i <= n:\n        yield i\n        i += 1\n\ng = sanoq(3)\nprint(next(g))\nprint(next(g))\nfor x in g:\n    print(x)\n```",
    "code": "def sanoq(n):\n    i = 1\n    while i <= n:\n        yield i\n        i += 1\n\ng = sanoq(3)\nprint(next(g))\nprint(next(g))\nfor x in g:\n    print(x)",
    "correct_answer": "1\n2\n3",
-   "explanation": "`next` ikki marta 1 va 2 ni oldi; keyin `for` generatorning qolgan qiymatini — 3 ni oladi."
+   "explanation": "`next` ikki marta 1 va 2 ni oldi; keyin `for` generatorning qolgan qiymatini — 3 ni oladi.",
+   "family": 167,
+   "variant": 0
   },
   {
    "id": 168,
@@ -3191,7 +3525,9 @@
    ],
    "question": "`yield` qiymat berib, funksiyani pauza qiladi va keyingi `next` da toʻxtagan joyidan davom ettiradi.",
    "correct_answer": "True",
-   "explanation": "`return` funksiyani tugatadi, `yield` esa pauza qiladi."
+   "explanation": "`return` funksiyani tugatadi, `yield` esa pauza qiladi.",
+   "family": 168,
+   "variant": 0
   },
   {
    "id": 169,
@@ -3206,7 +3542,9 @@
    ],
    "question": "Generator barcha qiymatlarni oldindan xotirada saqlaydi.",
    "correct_answer": "False",
-   "explanation": "Generator faqat joriy elementni ishlab chiqaradi — shuning uchun xotirani tejaydi."
+   "explanation": "Generator faqat joriy elementni ishlab chiqaradi — shuning uchun xotirani tejaydi.",
+   "family": 169,
+   "variant": 0
   },
   {
    "id": 170,
@@ -3221,7 +3559,9 @@
    ],
    "question": "Generator ifodasi kvadrat qavs `[ ]` bilan yoziladi.",
    "correct_answer": "False",
-   "explanation": "Kvadrat qavs — roʻyxat ifodasi; generator ifodasi oddiy qavs `( )` bilan yoziladi."
+   "explanation": "Kvadrat qavs — roʻyxat ifodasi; generator ifodasi oddiy qavs `( )` bilan yoziladi.",
+   "family": 170,
+   "variant": 0
   },
   {
    "id": 171,
@@ -3236,7 +3576,9 @@
    ],
    "question": "Generatorni ikkinchi marta aylanib chiqsak, yana toʻliq qiymatlar chiqadi.",
    "correct_answer": "False",
-   "explanation": "Generator bir marta \"sarflanadi\"; ikkinchi marta u boʻsh boʻladi."
+   "explanation": "Generator bir marta \"sarflanadi\"; ikkinchi marta u boʻsh boʻladi.",
+   "family": 171,
+   "variant": 0
   },
   {
    "id": 172,
@@ -3257,7 +3599,9 @@
     "D) Ikkalasi bir xil"
    ],
    "correct_answer": "B",
-   "explanation": "Generator funksiyasi `yield` orqali qiymatlarni birma-bir ishlab chiqaradi."
+   "explanation": "Generator funksiyasi `yield` orqali qiymatlarni birma-bir ishlab chiqaradi.",
+   "family": 172,
+   "variant": 0
   },
   {
    "id": 173,
@@ -3278,7 +3622,9 @@
     "D) Har doim tezroq ishlaydi"
    ],
    "correct_answer": "B",
-   "explanation": "Roʻyxat barcha elementlarni xotirada saqlaydi, generator esa kerak boʻlganda ishlab chiqaradi."
+   "explanation": "Roʻyxat barcha elementlarni xotirada saqlaydi, generator esa kerak boʻlganda ishlab chiqaradi.",
+   "family": 173,
+   "variant": 0
   },
   {
    "id": 174,
@@ -3294,7 +3640,9 @@
    "question": "Boʻsh joyga qaysi kalit soʻz yoziladi (funksiya generator boʻlishi uchun)?\n\n```python\ndef sanoq(n):\n    i = 1\n    while i <= n:\n        ____ i\n        i += 1\n\nprint(list(sanoq(3)))\n```",
    "code": "def sanoq(n):\n    i = 1\n    while i <= n:\n        ____ i\n        i += 1\n\nprint(list(sanoq(3)))",
    "correct_answer": "yield",
-   "explanation": "`yield` qiymat beradi va pauza qiladi; `list(...)` barcha qiymatlarni yigʻadi."
+   "explanation": "`yield` qiymat beradi va pauza qiladi; `list(...)` barcha qiymatlarni yigʻadi.",
+   "family": 174,
+   "variant": 0
   },
   {
    "id": 175,
@@ -3310,7 +3658,9 @@
    "question": "Boʻsh joyga qaysi soʻz yoziladi (generator ifodasini tuzish uchun)?\n\n```python\ng = (x * 2 ____ x in range(3))\nprint(list(g))\n```",
    "code": "g = (x * 2 ____ x in range(3))\nprint(list(g))",
    "correct_answer": "for",
-   "explanation": "Generator ifodasi: `(ifoda for oʻzgaruvchi in ketma-ketlik)`."
+   "explanation": "Generator ifodasi: `(ifoda for oʻzgaruvchi in ketma-ketlik)`.",
+   "family": 175,
+   "variant": 0
   },
   {
    "id": 176,
@@ -3335,7 +3685,9 @@
     "A",
     "B"
    ],
-   "explanation": "Generator ifodasi `( )` da va `yield` li funksiyaning chaqiruvi generator beradi; `[ ]` va `list(...)` esa roʻyxat qaytaradi."
+   "explanation": "Generator ifodasi `( )` da va `yield` li funksiyaning chaqiruvi generator beradi; `[ ]` va `list(...)` esa roʻyxat qaytaradi.",
+   "family": 176,
+   "variant": 0
   },
   {
    "id": 177,
@@ -3358,7 +3710,9 @@
     "D) 15000 chiqadi"
    ],
    "correct_answer": "C",
-   "explanation": "Roʻyxatda 3 ta element: indekslar 0, 1, 2. 3-indeks yoʻq — `IndexError: list index out of range`."
+   "explanation": "Roʻyxatda 3 ta element: indekslar 0, 1, 2. 3-indeks yoʻq — `IndexError: list index out of range`.",
+   "family": 177,
+   "variant": 0
   },
   {
    "id": 178,
@@ -3380,7 +3734,9 @@
     "D) NameError"
    ],
    "correct_answer": "A",
-   "explanation": "Qiymat turi toʻgʻri (satr), lekin mazmuni yaroqsiz — `ValueError`."
+   "explanation": "Qiymat turi toʻgʻri (satr), lekin mazmuni yaroqsiz — `ValueError`.",
+   "family": 178,
+   "variant": 0
   },
   {
    "id": 179,
@@ -3402,7 +3758,9 @@
     "D) None chiqadi"
    ],
    "correct_answer": "B",
-   "explanation": "Lugʻatda `sut` kaliti yoʻq — `KeyError`."
+   "explanation": "Lugʻatda `sut` kaliti yoʻq — `KeyError`.",
+   "family": 179,
+   "variant": 0
   },
   {
    "id": 180,
@@ -3424,7 +3782,9 @@
     "D) ZeroDivisionError xatosi chiqadi"
    ],
    "correct_answer": "D",
-   "explanation": "Nolga boʻlish mumkin emas."
+   "explanation": "Nolga boʻlish mumkin emas.",
+   "family": 180,
+   "variant": 0
   },
   {
    "id": 181,
@@ -3446,7 +3806,9 @@
     "D) SyntaxError"
    ],
    "correct_answer": "C",
-   "explanation": "Satr va sonni qoʻshib boʻlmaydi: turlar mos emas."
+   "explanation": "Satr va sonni qoʻshib boʻlmaydi: turlar mos emas.",
+   "family": 181,
+   "variant": 0
   },
   {
    "id": 182,
@@ -3468,7 +3830,9 @@
     "D) NameError xatosi chiqadi"
    ],
    "correct_answer": "D",
-   "explanation": "`narxx` nomi yaratilmagan — nom xato yozilgan."
+   "explanation": "`narxx` nomi yaratilmagan — nom xato yozilgan.",
+   "family": 182,
+   "variant": 0
   },
   {
    "id": 183,
@@ -3490,7 +3854,9 @@
     "D) SyntaxError"
    ],
    "correct_answer": "C",
-   "explanation": "Funksiya tanasi chekinish bilan yozilishi shart — `IndentationError`."
+   "explanation": "Funksiya tanasi chekinish bilan yozilishi shart — `IndentationError`.",
+   "family": 183,
+   "variant": 0
   },
   {
    "id": 184,
@@ -3512,7 +3878,9 @@
     "D) salom chiqadi"
    ],
    "correct_answer": "B",
-   "explanation": "Qavs yopilmagan — `SyntaxError`."
+   "explanation": "Qavs yopilmagan — `SyntaxError`.",
+   "family": 184,
+   "variant": 0
   },
   {
    "id": 185,
@@ -3534,7 +3902,9 @@
     "D) AssertionError xatosi chiqadi"
    ],
    "correct_answer": "D",
-   "explanation": "`assert` sharti yolgʻon (9 ≠ 10) — `AssertionError`, keyingi `print` ishlamaydi."
+   "explanation": "`assert` sharti yolgʻon (9 ≠ 10) — `AssertionError`, keyingi `print` ishlamaydi.",
+   "family": 185,
+   "variant": 0
   },
   {
    "id": 186,
@@ -3550,7 +3920,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef kvadrat(x):\n    return x * x\n\nassert kvadrat(3) == 9\nassert kvadrat(-2) == 4\nprint(\"Hamma tekshiruvlar oʻtdi\")\n```",
    "code": "def kvadrat(x):\n    return x * x\n\nassert kvadrat(3) == 9\nassert kvadrat(-2) == 4\nprint(\"Hamma tekshiruvlar oʻtdi\")",
    "correct_answer": "Hamma tekshiruvlar oʻtdi",
-   "explanation": "Ikkala `assert` sharti rost — hech narsa boʻlmaydi va oxirgi `print` bajariladi."
+   "explanation": "Ikkala `assert` sharti rost — hech narsa boʻlmaydi va oxirgi `print` bajariladi.",
+   "family": 186,
+   "variant": 0
   },
   {
    "id": 187,
@@ -3566,7 +3938,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef ortacha(a, b):\n    return a + b / 2\n\nprint(ortacha(4, 6))\n```",
    "code": "def ortacha(a, b):\n    return a + b / 2\n\nprint(ortacha(4, 6))",
    "correct_answer": "7.0",
-   "explanation": "Mantiqiy xato: boʻlish qoʻshishdan oldin bajariladi: 4 + 6 / 2 = 7.0. Oʻrtacha uchun `(a + b) / 2` kerak edi."
+   "explanation": "Mantiqiy xato: boʻlish qoʻshishdan oldin bajariladi: 4 + 6 / 2 = 7.0. Oʻrtacha uchun `(a + b) / 2` kerak edi.",
+   "family": 187,
+   "variant": 0
   },
   {
    "id": 188,
@@ -3588,7 +3962,9 @@
     "D) 7.0"
    ],
    "correct_answer": "B",
-   "explanation": "Qavs bilan avval yigʻindi (10), keyin 2 ga boʻlinadi: 5.0. `/` har doim `float` beradi."
+   "explanation": "Qavs bilan avval yigʻindi (10), keyin 2 ga boʻlinadi: 5.0. `/` har doim `float` beradi.",
+   "family": 188,
+   "variant": 0
   },
   {
    "id": 189,
@@ -3604,7 +3980,9 @@
    "question": "Quyidagi dastur ekranga nima chiqaradi?\n\n```python\ndef raqamlar_yigindisi(n):\n    s = 0\n    while n > 0:\n        print(f\"[debug] n={n}, s={s}\")\n        s += n % 10\n        n //= 10\n    return s\n\nprint(raqamlar_yigindisi(123))\n```",
    "code": "def raqamlar_yigindisi(n):\n    s = 0\n    while n > 0:\n        print(f\"[debug] n={n}, s={s}\")\n        s += n % 10\n        n //= 10\n    return s\n\nprint(raqamlar_yigindisi(123))",
    "correct_answer": "[debug] n=123, s=0\n[debug] n=12, s=3\n[debug] n=1, s=5\n6",
-   "explanation": "`[debug]` qatorlari oraliq qiymatlarni koʻrsatadi: 123 → 12 → 1. Oxirida yigʻindi 3 + 2 + 1 = 6."
+   "explanation": "`[debug]` qatorlari oraliq qiymatlarni koʻrsatadi: 123 → 12 → 1. Oxirida yigʻindi 3 + 2 + 1 = 6.",
+   "family": 189,
+   "variant": 0
   },
   {
    "id": 190,
@@ -3625,7 +4003,9 @@
     "D) Eng oxirgi qatordan: xato turi va matni"
    ],
    "correct_answer": "D",
-   "explanation": "Oxirgi qatorda xatoning turi va matni, undan oldin esa qator raqami boʻladi."
+   "explanation": "Oxirgi qatorda xatoning turi va matni, undan oldin esa qator raqami boʻladi.",
+   "family": 190,
+   "variant": 0
   },
   {
    "id": 191,
@@ -3646,7 +4026,9 @@
     "D) Qavs yopilmagan"
    ],
    "correct_answer": "B",
-   "explanation": "Mantiqiy xatolarni Python aytib bermaydi — ularni `print` va `assert` bilan qidirish kerak."
+   "explanation": "Mantiqiy xatolarni Python aytib bermaydi — ularni `print` va `assert` bilan qidirish kerak.",
+   "family": 191,
+   "variant": 0
   },
   {
    "id": 192,
@@ -3667,7 +4049,9 @@
     "D) Qavs, ikki nuqta yoki qoʻshtirnoq yetishmasligidan"
    ],
    "correct_answer": "D",
-   "explanation": "Sintaksis xatosi kod yozilish qoidasi buzilganda chiqadi."
+   "explanation": "Sintaksis xatosi kod yozilish qoidasi buzilganda chiqadi.",
+   "family": 192,
+   "variant": 0
   },
   {
    "id": 193,
@@ -3688,7 +4072,9 @@
     "D) Oʻzgaruvchi nomi xato yozilgan yoki yaratilmagan"
    ],
    "correct_answer": "D",
-   "explanation": "Python bunday nomni bilmaydi."
+   "explanation": "Python bunday nomni bilmaydi.",
+   "family": 193,
+   "variant": 0
   },
   {
    "id": 194,
@@ -3709,7 +4095,9 @@
     "D) Xatoga eʼtibor bermaslik"
    ],
    "correct_answer": "A",
-   "explanation": "Oraliq qiymatlar xato qayerda boshlanganini koʻrsatadi; topilgach `[debug]` qatorlari oʻchiriladi."
+   "explanation": "Oraliq qiymatlar xato qayerda boshlanganini koʻrsatadi; topilgach `[debug]` qatorlari oʻchiriladi.",
+   "family": 194,
+   "variant": 0
   },
   {
    "id": 195,
@@ -3731,7 +4119,9 @@
     "D) Xatoni qayta hosil qilib, eng kichik misolgacha qisqartirish"
    ],
    "correct_answer": "D",
-   "explanation": "Kodning yarmini izohga olish yoki 3 ta element bilan sinab koʻrish xato qayerdaligini aniqlaydi."
+   "explanation": "Kodning yarmini izohga olish yoki 3 ta element bilan sinab koʻrish xato qayerdaligini aniqlaydi.",
+   "family": 195,
+   "variant": 0
   },
   {
    "id": 196,
@@ -3752,7 +4142,9 @@
     "D) Oʻzgaruvchi nomini hamma joyda oʻzgartiradi"
    ],
    "correct_answer": "B",
-   "explanation": "F10 — keyingi qatorga, F11 — funksiya ichiga kirish."
+   "explanation": "F10 — keyingi qatorga, F11 — funksiya ichiga kirish.",
+   "family": 196,
+   "variant": 0
   },
   {
    "id": 197,
@@ -3773,7 +4165,9 @@
     "D) Keyingi qatorga oʻtadi (funksiya ichiga kirmay)"
    ],
    "correct_answer": "B",
-   "explanation": "F10 — keyingi qatorga oʻtish, F11 — funksiya ichiga kirish."
+   "explanation": "F10 — keyingi qatorga oʻtish, F11 — funksiya ichiga kirish.",
+   "family": 197,
+   "variant": 0
   },
   {
    "id": 198,
@@ -3794,7 +4188,9 @@
     "D) F2"
    ],
    "correct_answer": "A",
-   "explanation": "`Ctrl + /` izohga oladi va qaytaradi; `F2` — oʻzgaruvchi nomini hamma joyda oʻzgartirish."
+   "explanation": "`Ctrl + /` izohga oladi va qaytaradi; `F2` — oʻzgaruvchi nomini hamma joyda oʻzgartirish.",
+   "family": 198,
+   "variant": 0
   },
   {
    "id": 199,
@@ -3815,7 +4211,9 @@
     "D) Oʻzgaruvchi nomini hamma joyda birdan oʻzgartiradi"
    ],
    "correct_answer": "D",
-   "explanation": "Bu qoʻlda har bir joyni tuzatishdan xavfsizroq."
+   "explanation": "Bu qoʻlda har bir joyni tuzatishdan xavfsizroq.",
+   "family": 199,
+   "variant": 0
   },
   {
    "id": 200,
@@ -3830,7 +4228,9 @@
    ],
    "question": "`assert` sharti yolgʻon boʻlsa, `AssertionError` chiqadi.",
    "correct_answer": "True",
-   "explanation": "`assert` — kichik avtomatik test: kutilgan natija bilan haqiqiy natijani solishtiradi."
+   "explanation": "`assert` — kichik avtomatik test: kutilgan natija bilan haqiqiy natijani solishtiradi.",
+   "family": 200,
+   "variant": 0
   },
   {
    "id": 201,
@@ -3845,7 +4245,9 @@
    ],
    "question": "`IndexError` roʻyxatda mavjud boʻlmagan indeksga murojaat qilinganda chiqadi.",
    "correct_answer": "True",
-   "explanation": "`list index out of range` — masalan, 3 elementli roʻyxatda `[3]`."
+   "explanation": "`list index out of range` — masalan, 3 elementli roʻyxatda `[3]`.",
+   "family": 201,
+   "variant": 0
   },
   {
    "id": 202,
@@ -3869,7 +4271,9 @@
     "A",
     "B"
    ],
-   "explanation": "Roʻyxat va satrda chegaradan chiqish — `IndexError`; lugʻatda yoʻq kalit — `KeyError`; `int(\"x\")` — `ValueError`."
+   "explanation": "Roʻyxat va satrda chegaradan chiqish — `IndexError`; lugʻatda yoʻq kalit — `KeyError`; `int(\"x\")` — `ValueError`.",
+   "family": 202,
+   "variant": 0
   },
   {
    "id": 203,
@@ -3893,7 +4297,9 @@
     "A",
     "B"
    ],
-   "explanation": "Turlar mos kelmasa `TypeError`: `10 / 0` — `ZeroDivisionError`, `int(\"abc\")` — `ValueError`."
+   "explanation": "Turlar mos kelmasa `TypeError`: `10 / 0` — `ZeroDivisionError`, `int(\"abc\")` — `ValueError`.",
+   "family": 203,
+   "variant": 0
   },
   {
    "id": 1003,
