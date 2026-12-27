@@ -1,0 +1,32 @@
+{
+ "exam": {
+  "1": "def yangi_narx(narx, foiz=10):\n    return narx - narx * foiz // 100\n\n\nnarx = int(input())\nfoiz = int(input())\nif foiz == 0:\n    print(f\"Yangi narx: {yangi_narx(narx)}\")\nelse:\n    print(f\"Yangi narx: {yangi_narx(narx, foiz)}\")\n",
+  "2": "def tortburchak(a, b):\n    return a * b, 2 * (a + b)\n\n\na = int(input())\nb = int(input())\nyuza, perimetr = tortburchak(a, b)\nprint(f\"Yuza: {yuza}\")\nprint(f\"Perimetr: {perimetr}\")\n",
+  "3": "def soliq(daromad):\n    if daromad <= 5000000:\n        return daromad * 12 // 100\n    return 5000000 * 12 // 100 + (daromad - 5000000) * 15 // 100\n\n\ndaromad = int(input())\ns = soliq(daromad)\nprint(f\"Soliq: {s}\")\nprint(f\"Qoladi: {daromad - s}\")\n",
+  "4": "def chek(narx, soni=1, *, chegirma=0):\n    jami = narx * soni\n    return jami - jami * chegirma // 100\n\n\nmahsulot = input()\nnarx = int(input())\nsoni = int(input())\nchegirma = int(input())\nprint(f\"Mahsulot: {mahsulot}\")\nprint(f\"Tolov: {chek(narx, soni=soni, chegirma=chegirma)} som\")\n",
+  "5": "def ortacha(*ballar):\n    if len(ballar) == 0:\n        return 0\n    return round(sum(ballar) / len(ballar), 1)\n\n\nballar = list(map(int, input().split()))\nprint(f\"Ortacha: {ortacha(*ballar)}\")\n",
+  "6": "jami = 0\n\n\ndef qosh(summa):\n    global jami\n    jami += summa\n\n\nn = int(input())\nfor i in range(n):\n    qosh(int(input()))\nprint(f\"Jami: {jami}\")\n",
+  "7": "def profil(**malumot):\n    for kalit, qiymat in malumot.items():\n        print(f\"{kalit}: {qiymat}\")\n\n\nism = input()\nyosh = int(input())\nshahar = input()\nprofil(ism=ism, yosh=yosh, shahar=shahar)\n",
+  "8": "def juft_mi(n):\n    return n % 2 == 0\n\n\nsonlar = list(map(int, input().split()))\nsoni = 0\nfor s in sonlar:\n    if juft_mi(s):\n        soni += 1\nprint(f\"Juftlar: {soni}\")\n",
+  "9": "def hisoblagich(qadam):\n    son = 0\n\n    def bosish():\n        nonlocal son\n        son += qadam\n        return son\n\n    return bosish\n\n\nqadam = int(input())\nk = int(input())\nb = hisoblagich(qadam)\nfor i in range(k):\n    print(b())\n",
+  "10": "def somga(dollar, kurs=12500, *, komissiya=0):\n    jami = dollar * kurs\n    return jami + jami * komissiya // 100\n\n\ndollar = int(input())\nkurs = int(input())\nkomissiya = int(input())\nif kurs == 0:\n    print(f\"Som: {somga(dollar, komissiya=komissiya)}\")\nelse:\n    print(f\"Som: {somga(dollar, kurs, komissiya=komissiya)}\")\n",
+  "11": "n = int(input())\ntalabalar = []\nfor i in range(n):\n    ism, ball = input().split()\n    talabalar.append((ism, int(ball)))\nfor ism, ball in sorted(talabalar, key=lambda t: t[1], reverse=True):\n    print(f\"{ism}: {ball}\")\n",
+  "12": "sozlar = input().split()\neng = max(sozlar, key=len)\nprint(f\"Eng uzun: {eng} ({len(eng)})\")\n",
+  "13": "narxlar = list(map(int, input().split()))\nchegara = int(input())\nqimmat = list(filter(lambda n: n > chegara, narxlar))\nif len(qimmat) == 0:\n    print(\"Yoq\")\nelse:\n    print(\" \".join(map(str, qimmat)))\n",
+  "14": "def faktorial(n):\n    if n <= 1:\n        return 1\n    return n * faktorial(n - 1)\n\n\nn = int(input())\nprint(f\"{n}! = {faktorial(n)}\")\n",
+  "15": "def yigindi(n):\n    if n < 10:\n        return n\n    return n % 10 + yigindi(n // 10)\n\n\nprint(yigindi(int(input())))\n",
+  "16": "def daraja(a, n):\n    if n == 0:\n        return 1\n    return a * daraja(a, n - 1)\n\n\na = int(input())\nn = int(input())\nprint(daraja(a, n))\n",
+  "17": "def fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\n\nprint(fib(int(input())))\n",
+  "18": "def juftlar(n):\n    k = 1\n    while k <= n:\n        yield 2 * k\n        k += 1\n\n\nn = int(input())\nfor x in juftlar(n):\n    print(x)\n",
+  "19": "n = int(input())\nprint(sum(x * x for x in range(1, n + 1) if x % 2 == 1))\n",
+  "20": "def raqamlar_yigindisi(n):\n    s = 0\n    while n > 0:\n        print(f\"[debug] n={n}, s={s}\")\n        s += n % 10\n        n //= 10\n    return s\n\n\nn = int(input())\nprint(f\"Yigindi: {raqamlar_yigindisi(n)}\")\n"
+ },
+ "sample": {
+  "1": "def salom(ism, xabar=\"Salom\"):\n    return f\"{xabar}, {ism}!\"\n\n\nism = input()\nxabar = input()\nif xabar == \"\":\n    print(salom(ism))\nelse:\n    print(salom(ism, xabar))\n",
+  "2": "def hisob(*sonlar):\n    return sum(sonlar), max(sonlar)\n\n\nsonlar = list(map(int, input().split()))\njami, katta = hisob(*sonlar)\nprint(f\"Yigindi: {jami}\")\nprint(f\"Eng katta: {katta}\")\n",
+  "3": "eng = 0\n\n\ndef yangila(x):\n    global eng\n    if x > eng:\n        eng = x\n\n\nn = int(input())\nfor i in range(n):\n    yangila(int(input()))\nprint(f\"Eng yaxshi: {eng}\")\n",
+  "4": "sozlar = input().split()\nprint(\" \".join(sorted(sozlar, key=lambda s: len(s))))\n",
+  "5": "def raqamlar(n):\n    if n < 10:\n        return 1\n    return 1 + raqamlar(n // 10)\n\n\nprint(raqamlar(int(input())))\n",
+  "6": "def kvadratlar(n):\n    k = 1\n    while k <= n:\n        yield k * k\n        k += 1\n\n\nn = int(input())\nfor x in kvadratlar(n):\n    print(x)\n"
+ }
+}
